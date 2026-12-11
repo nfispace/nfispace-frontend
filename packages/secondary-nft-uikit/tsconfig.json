@@ -1,0 +1,80 @@
+{
+	"compilerOptions": {
+		"allowJs": true,
+		"esModuleInterop": true,
+		"forceConsistentCasingInFileNames": true,
+		"isolatedModules": true,
+		"jsx": "react-jsx",
+		"lib": [
+			"DOM",
+			"DOM.Iterable",
+			"ESNext"
+		],
+		"module": "ESNext",
+		"moduleResolution": "node",
+		"noEmit": false,
+		"noImplicitAny": true,
+		"noImplicitThis": true,
+		"noUnusedLocals": true,
+		"noUnusedParameters": true,
+		"resolveJsonModule": true,
+		"skipLibCheck": true,
+		"strict": true,
+		"target": "ESNext",
+		"types": [
+			"@testing-library/jest-dom",
+			"node",
+			"vitest",
+			"webpack-env"
+		],
+		"outDir": "build",
+		"baseUrl": ".",
+		"paths": {
+			"@components/*": [
+				"../secondary-nft/src/components/*"
+			],
+			"@redux/*": [
+				"../secondary-nft/src/redux/*"
+			],
+			"@services/*": [
+				"../secondary-nft/src/services/*"
+			],
+			"@helpers/*": [
+				"../secondary-nft/src/helpers/*"
+			],
+			"@utils/*": [
+				"../secondary-nft/src/utils/*"
+			],
+			"@hooks/*": [
+				"../secondary-nft/src/hooks/*"
+			],
+			"@constants/*": [
+				"../secondary-nft/src/constants/*"
+			],
+			"@contexts/*": [
+				"../secondary-nft/src/contexts/*"
+			],
+			"@providers/*": [
+				"../secondary-nft/src/providers/*"
+			],
+			"@lib/*": [
+				"../secondary-nft/src/lib/*"
+			],
+			"@contracts/*": [
+				"../secondary-nft/src/contracts/*"
+			]
+		}
+	},
+	"exclude": [
+		"node_modules",
+		"build/**/*",
+		"/build",
+		"/lib"
+	],
+	"include": [
+		"**/*.js",
+		"**/*.ts",
+		"**/*.tsx",
+		".storybook/**.tsx"
+	]
+}

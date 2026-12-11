@@ -1,0 +1,11 @@
+**/node_modules
+**/dist
+**/build
+**/.next
+**/coverage
+**/storybook-static
+**/.env*.local
+**/*.tsbuildinfo
+.git
+.vscode
+.idea

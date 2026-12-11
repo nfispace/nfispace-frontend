@@ -1,0 +1,103 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`molecules/Dropdown > matches snapshot 1`] = `
+<div>
+  <div
+    class="relative flex h-max flex-col gap-spacing-md w-64"
+  >
+    <div
+      class="typo-body3-semi h-max w-full text-colors-text-primary "
+    >
+      Dropdown Label
+    </div>
+    <div
+      class="flex cursor-pointer items-center justify-center gap-spacing-md rounded-radius-full border border-colors-border-primary bg-colors-background-primary px-spacing-xl py-spacing-md w-64 h-10"
+      data-testid="option-dropdown"
+    >
+      <div
+        class=" w-full text-colors-text-primary text-lg"
+      >
+        <div
+          class="flex flex-row items-center gap-2"
+        >
+          <p
+            class="truncate"
+          >
+            Option 1
+          </p>
+        </div>
+      </div>
+      <div
+        class="transform duration-300 "
+      >
+        <svg
+          data-testid="arrow-down-icon"
+          fill="none"
+          height="20"
+          style="font-size: 20px; color: blue;"
+          viewBox="0 0 24 24"
+          width="20"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M10.6211 20.1328C11.1094 20.6211 11.9023 20.6211 12.3906 20.1328L18.6406 13.8828C19.1289 13.3945 19.1289 12.6016 18.6406 12.1133C18.1523 11.625 17.3594 11.625 16.8711 12.1133L12.7539 16.2344V4.25C12.7539 3.55859 12.1953 3 11.5039 3C10.8125 3 10.2539 3.55859 10.2539 4.25V16.2305L6.13672 12.1172C5.64844 11.6289 4.85547 11.6289 4.36719 12.1172C3.87891 12.6055 3.87891 13.3984 4.36719 13.8867L10.6172 20.1367L10.6211 20.1328Z"
+            fill="blue"
+          />
+        </svg>
+      </div>
+    </div>
+    <button
+      class="flex h-10 min-w-[150px] items-center justify-center rounded-full bg-colors-background-secondary text-colors-text-tertiary hidden"
+      data-testid="arrow-dropdown"
+    >
+      <svg
+        data-testid="up-down-icon"
+        fill="none"
+        height="24"
+        viewBox="0 0 16 16"
+        width="24"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M11.3333 12.6667L8.66667 10.1667M4.66667 10.1667V2.66667V10.1667ZM4.66667 2.66667L2 5.16667L4.66667 2.66667ZM4.66667 2.66667L7.33333 5.16667L4.66667 2.66667ZM11.3333 5.16667V12.6667V5.16667ZM11.3333 12.6667L14 10.1667L11.3333 12.6667Z"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+    </button>
+    <div
+      class="absolute left-0 top-[60px] z-50 h-max w-full flex-col rounded-radius-md border border-colors-border-secondary bg-colors-background-primary  py-spacing-xs shadow-shadow-sm flex pointer-events-none opacity-0 transition-all duration-300 ease-out bg-gray-100"
+    >
+      <div
+        class="h-10 w-full cursor-pointer px-spacing-md py-spacing-xxs p-4"
+        data-testid="item-dropdown"
+      >
+        <div
+          class="rounded-radius-sm p-spacing-md bg-colors-background-primary hover:bg-colors-background-secondary flex flex-row items-center gap-[6px] rounded-md"
+        >
+          <div
+            class="gap-spacing-md text-nowrap px-spacing-xxs text-colors-text-primary disabled:text-colors-text-disable text-base truncate"
+          >
+            Option 1
+          </div>
+        </div>
+      </div>
+      <div
+        class="h-10 w-full cursor-pointer px-spacing-md py-spacing-xxs p-4"
+        data-testid="item-dropdown"
+      >
+        <div
+          class="rounded-radius-sm p-spacing-md bg-colors-background-primary hover:bg-colors-background-secondary flex flex-row items-center gap-[6px] rounded-md"
+        >
+          <div
+            class="gap-spacing-md text-nowrap px-spacing-xxs text-colors-text-primary disabled:text-colors-text-disable text-base truncate"
+          >
+            Option 2
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

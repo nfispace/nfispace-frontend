@@ -1,0 +1,96 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`ExplorerCollectionCard renders correctly 1`] = `
+<div>
+  <a
+    aria-label="explore-collection-"
+    href=""
+  >
+    <div
+      class="relative aspect-square h-auto w-full max-w-[500px] cursor-pointer flex-col overflow-hidden rounded-lg border-[0.5px] border-colors-border-secondary tablet:aspect-[352/274] desktop:aspect-[324/254]"
+    >
+      <div
+        class="absolute h-full w-full"
+      >
+        <picture>
+          <source
+            media="(max-width:599px)"
+            srcset="/api/v1/cdn/image/width=274,height=274,format=webp,quality=80/"
+          />
+          <source
+            media="(max-width:1023px)"
+            srcset="/api/v1/cdn/image/width=220,height=173,format=webp,quality=80/"
+          />
+          <source
+            media="(min-width:1024px)"
+            srcset="/api/v1/cdn/image/width=352,height=275,format=webp,quality=80/"
+          />
+          <img
+            alt="explore-collection-card-cover-"
+            class="object-cover"
+            data-nimg="fill"
+            decoding="async"
+            src="http://localhost:3000/api/v1/cdn/image/width=1000,height=1000,format=webp,quality=50/"
+            style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+          />
+        </picture>
+      </div>
+      <div
+        class="absolute flex h-full w-full flex-col items-center justify-center gap-6 bg-gradient-to-b from-[rgba(0,0,0,0)] from-[0%] to-[rgba(0,0,0,1)] to-[100%] px-[16px] pb-[14px] pt-[24px] mobile:gap-[14px] tablet:px-spacing-2xl tablet:py-spacing-5xl desktop:px-spacing-2xl desktop:py-spacing-5xl"
+      >
+        <div
+          class="flex w-full flex-col items-center gap-spacing-md"
+        >
+          <div
+            class="relative aspect-square overflow-hidden rounded-radius-sm border-[2px]  shadow-[0_1px_4px_0px_rgba(0,0,0,0.04)]  mobile:w-[30%] mobile:max-w-[80px] tablet:w-[28.4%] tablet:max-w-[100px] desktop:w-[28.4%] desktop:max-w-[80px]"
+          >
+            <img
+              alt="explore-collection-card-avatar-"
+              class="object-cover "
+              data-nimg="fill"
+              decoding="async"
+              src="http://localhost:3000/api/v1/cdn/image/width=1000,height=1000,format=webp,quality=50/"
+              style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+            />
+          </div>
+          <div
+            class="typo-body2-semi max-w-[100%] truncate text-center text-colors-text-on-brand"
+          />
+        </div>
+        <div
+          class="flex w-full flex-row items-center gap-2 tablet:p-2 desktop:p-1"
+        >
+          <div
+            class="flex w-full flex-col items-center rounded-radius-xs"
+          >
+            <div
+              class="typo-small-reg text-nowrap text-colors-text-on-brand"
+            />
+            <div
+              class="typo-small-med text-nowrap text-colors-text-on-brand"
+            >
+              0
+               
+            </div>
+          </div>
+          <div
+            class="h-6 border-r border-r-[#B9B9B7]"
+          />
+          <div
+            class="flex w-full flex-col items-center rounded-radius-xs"
+          >
+            <div
+              class="typo-small-reg text-nowrap text-colors-text-on-brand"
+            />
+            <div
+              class="typo-small-med text-nowrap text-colors-text-on-brand"
+            >
+              -
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </a>
+</div>
+`;

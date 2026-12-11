@@ -1,0 +1,20 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`MintSchedule renders correctly 1`] = `
+<div>
+  <div
+    class="relative z-20 w-full max-w-[880px] overflow-hidden rounded-2xl p-6 mobile:p-4"
+  >
+    <div
+      class="absolute left-0 top-0 h-full w-full bg-[#1B1C1B]/56 opacity-80 backdrop-blur-[65.6px]"
+    />
+    <div
+      class="relative z-10"
+    >
+      <div
+        class="typo-body1-med mb-3 text-[#858584] tablet:typo-body2-med"
+      />
+    </div>
+  </div>
+</div>
+`;

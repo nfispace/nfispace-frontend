@@ -1,0 +1,249 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`UserMenu renders correctly 1`] = `
+<div>
+  <div
+    class="relative w-full h-max"
+  >
+    <div
+      class="hidden h-[44px] w-full min-w-[218px] cursor-pointer flex-row items-center justify-between rounded-radius-4xl border border-colors-border-primary bg-colors-component-buttons-primary-foreground px-spacing-xl py-spacing-md desktop:flex"
+    >
+      <div
+        class="flex h-max w-max flex-row gap-spacing-md"
+      >
+        <section
+          class="undefined"
+          data-testid="avatar-link"
+        >
+          <div
+            class="w-[24px] h-[24px] rounded-full"
+          >
+            <p>
+              Image not available
+            </p>
+          </div>
+        </section>
+        <p
+          class="typo-body2-med text-colors-component-buttons-tertiary-foreground"
+        >
+          0x1
+        </p>
+      </div>
+      <div
+        class="transition-all "
+      >
+        <svg
+          aria-hidden="true"
+          class="svg-inline--fa fa-chevron-down h-[16px] w-[16px] text-colors-foreground-tertiary"
+          data-icon="chevron-down"
+          data-prefix="fas"
+          focusable="false"
+          role="img"
+          viewBox="0 0 512 512"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M233.4 406.6c12.5 12.5 32.8 12.5 45.3 0l192-192c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 338.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l192 192z"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+    </div>
+    <div
+      class="hidden absolute left-0 top-[60px] h-max w-full min-w-[218px] rounded-radius-md border border-solid border-colors-border-primary bg-colors-background-primary p-spacing-md shadow-shadow-sm"
+    >
+      <div
+        class="flex h-max w-full flex-col gap-spacing-md"
+      >
+        <div
+          class="flex h-[40px] w-full cursor-pointer flex-row items-center justify-between rounded-md bg-colors-background-primary p-spacing-md hover:bg-colors-background-secondary"
+        >
+          <div
+            class="flex h-max w-max flex-row gap-2"
+          >
+            <section
+              class="undefined"
+              data-testid="avatar-link"
+            >
+              <div
+                class="w-[24px] h-[24px] rounded-full"
+              >
+                <p>
+                  Image not available
+                </p>
+              </div>
+            </section>
+            <p
+              class="typo-body3-med text-colors-text-brand"
+            >
+              0x1
+            </p>
+          </div>
+          <svg
+            data-testid="copy-icon"
+            fill="none"
+            height="16"
+            viewBox="0 0 16 16"
+            width="16"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <g
+              clip-path="url(#clip0_1719_5454)"
+            >
+              <path
+                clip-rule="evenodd"
+                d="M5.33337 7.33325C5.33337 6.22868 6.2288 5.33325 7.33337 5.33325H13.3334C14.4379 5.33325 15.3334 6.22868 15.3334 7.33325V13.3333C15.3334 14.4378 14.4379 15.3333 13.3334 15.3333H7.33337C6.2288 15.3333 5.33337 14.4378 5.33337 13.3333V7.33325ZM7.33337 6.66659C6.96518 6.66659 6.66671 6.96506 6.66671 7.33325V13.3333C6.66671 13.7014 6.96518 13.9999 7.33337 13.9999H13.3334C13.7016 13.9999 14 13.7014 14 13.3333V7.33325C14 6.96506 13.7016 6.66659 13.3334 6.66659H7.33337Z"
+                fill="var(--colors-foreground-tertiary)"
+                fill-rule="evenodd"
+              />
+              <path
+                clip-rule="evenodd"
+                d="M2.66663 2.00008C2.29844 2.00008 1.99996 2.29856 1.99996 2.66675V8.66675C1.99996 9.03494 2.29844 9.33342 2.66663 9.33342H3.33329C3.70148 9.33342 3.99996 9.63189 3.99996 10.0001C3.99996 10.3683 3.70148 10.6667 3.33329 10.6667H2.66663C1.56206 10.6667 0.666626 9.77132 0.666626 8.66675V2.66675C0.666626 1.56218 1.56206 0.666748 2.66663 0.666748H8.66663C9.7712 0.666748 10.6666 1.56218 10.6666 2.66675V3.33341C10.6666 3.7016 10.3681 4.00008 9.99996 4.00008C9.63177 4.00008 9.33329 3.7016 9.33329 3.33341V2.66675C9.33329 2.29856 9.03482 2.00008 8.66663 2.00008H2.66663Z"
+                fill="var(--colors-foreground-tertiary)"
+                fill-rule="evenodd"
+              />
+            </g>
+            <defs>
+              <clippath
+                id="clip0_1719_5454"
+              >
+                <rect
+                  fill="white"
+                  height="16"
+                  width="16"
+                />
+              </clippath>
+            </defs>
+          </svg>
+        </div>
+        <a
+          aria-label="my-nft-page"
+          href="/profile/0x1"
+        >
+          <button
+            aria-label="dropdown-list-item-"
+            class="w-full min-w-[180px] h-10 group flex cursor-pointer items-center justify-center px-spacing-md py-spacing-xxs disabled:pointer-events-none"
+            type="button"
+          >
+            <div
+              class="flex h-full w-full flex-row gap-spacing-lg rounded-radius-sm bg-colors-background-primary p-spacing-md hover:bg-colors-background-secondary undefined"
+            >
+              <div
+                class="flex h-full w-full flex-row items-center justify-center gap-spacing-md"
+              >
+                <div
+                  class="typo-body3-med w-full px-spacing-xxs text-start text-colors-text-primary group-disabled:text-colors-text-disable"
+                />
+              </div>
+            </div>
+          </button>
+        </a>
+        <button
+          aria-label="dropdown-list-item-"
+          class="w-full min-w-[180px] h-10 group flex cursor-pointer items-center justify-center px-spacing-md py-spacing-xxs disabled:pointer-events-none"
+          type="button"
+        >
+          <div
+            class="flex h-full w-full flex-row gap-spacing-lg rounded-radius-sm bg-colors-background-primary p-spacing-md hover:bg-colors-background-secondary undefined"
+          >
+            <div
+              class="flex h-full w-full flex-row items-center justify-center gap-spacing-md"
+            >
+              <div
+                class="typo-body3-med w-full px-spacing-xxs text-start text-colors-text-primary group-disabled:text-colors-text-disable"
+              />
+            </div>
+          </div>
+        </button>
+      </div>
+    </div>
+    <div
+      class="flex w-full flex-col items-start justify-start gap-2 desktop:hidden"
+    >
+      <div
+        class="flex items-center justify-start gap-2"
+      >
+        <section
+          class="undefined"
+          data-testid="avatar-link"
+        >
+          <div
+            class="w-[40px] h-[40px] rounded-full"
+          >
+            <p>
+              Image not available
+            </p>
+          </div>
+        </section>
+        <p
+          class="typo-body3-semi text-colors-text-primary"
+        >
+          0x1
+        </p>
+        <div
+          class="ml-1 cursor-pointer rounded-lg border border-colors-border-primary p-2"
+        >
+          <svg
+            data-testid="copy-icon"
+            fill="none"
+            height="16"
+            viewBox="0 0 16 16"
+            width="16"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <g
+              clip-path="url(#clip0_1719_5454)"
+            >
+              <path
+                clip-rule="evenodd"
+                d="M5.33337 7.33325C5.33337 6.22868 6.2288 5.33325 7.33337 5.33325H13.3334C14.4379 5.33325 15.3334 6.22868 15.3334 7.33325V13.3333C15.3334 14.4378 14.4379 15.3333 13.3334 15.3333H7.33337C6.2288 15.3333 5.33337 14.4378 5.33337 13.3333V7.33325ZM7.33337 6.66659C6.96518 6.66659 6.66671 6.96506 6.66671 7.33325V13.3333C6.66671 13.7014 6.96518 13.9999 7.33337 13.9999H13.3334C13.7016 13.9999 14 13.7014 14 13.3333V7.33325C14 6.96506 13.7016 6.66659 13.3334 6.66659H7.33337Z"
+                fill="var(--colors-text-primary)"
+                fill-rule="evenodd"
+              />
+              <path
+                clip-rule="evenodd"
+                d="M2.66663 2.00008C2.29844 2.00008 1.99996 2.29856 1.99996 2.66675V8.66675C1.99996 9.03494 2.29844 9.33342 2.66663 9.33342H3.33329C3.70148 9.33342 3.99996 9.63189 3.99996 10.0001C3.99996 10.3683 3.70148 10.6667 3.33329 10.6667H2.66663C1.56206 10.6667 0.666626 9.77132 0.666626 8.66675V2.66675C0.666626 1.56218 1.56206 0.666748 2.66663 0.666748H8.66663C9.7712 0.666748 10.6666 1.56218 10.6666 2.66675V3.33341C10.6666 3.7016 10.3681 4.00008 9.99996 4.00008C9.63177 4.00008 9.33329 3.7016 9.33329 3.33341V2.66675C9.33329 2.29856 9.03482 2.00008 8.66663 2.00008H2.66663Z"
+                fill="var(--colors-text-primary)"
+                fill-rule="evenodd"
+              />
+            </g>
+            <defs>
+              <clippath
+                id="clip0_1719_5454"
+              >
+                <rect
+                  fill="white"
+                  height="16"
+                  width="16"
+                />
+              </clippath>
+            </defs>
+          </svg>
+        </div>
+      </div>
+      <a
+        aria-label="my-nft-page"
+        href="/profile/0x1"
+      >
+        <div
+          class="flex w-full cursor-pointer items-center justify-start px-4 py-2"
+        >
+          <p
+            class="typo-body2-med text-colors-text-primary"
+          />
+        </div>
+      </a>
+      <div
+        class="h-[1px] w-full bg-colors-border-primary"
+      />
+      <button
+        class="flex w-full cursor-pointer items-center justify-start px-4 py-2"
+      >
+        <p
+          class="typo-body2-med text-colors-text-primary"
+        />
+      </button>
+    </div>
+  </div>
+</div>
+`;

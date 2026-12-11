@@ -1,0 +1,147 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`ConnectWalletFailModal renders correctly 1`] = `
+<div>
+  <div
+    class="fixed left-0 right-0 top-0 z-[999] h-full w-full  invisible"
+  >
+    <div
+      class="absolute z-0 min-h-full w-full cursor-pointer bg-black bg-opacity-25"
+    />
+    <div
+      class="absolute z-10 flex h-full w-full items-center justify-center overflow-x-hidden overflow-y-scroll mobile:overflow-y-hidden undefined"
+    >
+      <div
+        class="no-scrollbar relative max-h-full  transform transition-[transform,opacity] ease-out translate-y-[20vh] opacity-0 duration-150"
+      >
+        <div
+          class="grid  min-w-[300px] grid-rows-[max-content_1fr] rounded-b-radius-2xl rounded-t-radius-2xl bg-colors-component-buttons-secondary-foreground-hover transition-all ease-in-out mobile:h-fit mobile:max-h-screen  mobile:w-[340px] w-[430px] pt-2 px-4 pb-5 !rounded-lg"
+        >
+          <div
+            class="flex items-start justify-between  undefined"
+          >
+            <button
+              aria-label="button x mark"
+              class="ms-auto inline-flex h-8 w-8 items-center justify-center rounded-lg bg-transparent"
+              data-modal-hide="default-modal"
+              type="button"
+            >
+              <svg
+                aria-hidden="true"
+                class="svg-inline--fa fa-xmark h-[36px] w-[15px] text-colors-text-tertiary !text-colors-text-primary !w-[13px]"
+                data-icon="xmark"
+                data-prefix="fas"
+                focusable="false"
+                role="img"
+                viewBox="0 0 384 512"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M342.6 150.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L192 210.7 86.6 105.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L146.7 256 41.4 361.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L192 301.3 297.4 406.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L237.3 256 342.6 150.6z"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
+          </div>
+          <div
+            class="absolute left-4 top-[15px] cursor-pointer"
+          >
+            <svg
+              data-testid="arrow-left-icon"
+              fill="none"
+              height="22"
+              style="font-size: 22px;"
+              viewBox="0 0 24 24"
+              width="22"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M3.36719 10.6201C2.87891 11.1084 2.87891 11.9014 3.36719 12.3896L9.61719 18.6396C10.1055 19.1279 10.8984 19.1279 11.3867 18.6396C11.875 18.1514 11.875 17.3584 11.3867 16.8701L7.26562 12.7529H19.25C19.9414 12.7529 20.5 12.1943 20.5 11.5029C20.5 10.8115 19.9414 10.2529 19.25 10.2529H7.26953L11.3828 6.13574C11.8711 5.64746 11.8711 4.85449 11.3828 4.36621C10.8945 3.87793 10.1016 3.87793 9.61328 4.36621L3.36328 10.6162L3.36719 10.6201Z"
+                fill="var(--colors-text-primary)"
+              />
+            </svg>
+          </div>
+          <div
+            class="flex flex-col items-center gap-5"
+          >
+            <div
+              class="relative h-[90px] w-[90px]"
+            >
+              <div
+                class="relative flex h-[90px] w-[90px] items-center justify-center rounded-full bg-colors-text-error shadow-[0_2px_6px_0_#24C4A133]"
+                data-testid="circle-loading-icon"
+              >
+                <div
+                  class="rounded-ful h-[84px] w-[84px] rounded-full bg-colors-component-buttons-secondary-foreground-hover"
+                />
+              </div>
+              <div
+                class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 transform"
+              >
+                <svg
+                  data-testid="okx-icon"
+                  fill="none"
+                  height="48"
+                  viewBox="0 0 180 180"
+                  width="48"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M0 24C0 10.7452 10.7452 0 24 0H155.663C168.917 0 179.663 10.7452 179.663 24V155.539C179.663 168.794 168.917 179.539 155.663 179.539H24C10.7452 179.539 0 168.794 0 155.539V24Z"
+                    fill="black"
+                  />
+                  <path
+                    d="M106.611 70.469H73.1755C71.7562 70.469 70.5928 71.6325 70.5928 73.0517V106.487C70.5928 107.906 71.7562 109.07 73.1755 109.07H106.611C108.03 109.07 109.194 107.906 109.194 106.487V73.0517C109.194 71.6325 108.03 70.469 106.611 70.469Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M68.0182 32H34.5828C33.1635 32 32 33.1635 32 34.5828V68.0182C32 69.4375 33.1635 70.6009 34.5828 70.6009H68.0182C69.4375 70.6009 70.6009 69.4375 70.6009 68.0182V34.5828C70.5927 33.1635 69.4375 32 68.0182 32Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M145.08 32H111.644C110.225 32 109.062 33.1635 109.062 34.5828V68.0182C109.062 69.4375 110.225 70.6009 111.644 70.6009H145.08C146.499 70.6009 147.662 69.4375 147.662 68.0182V34.5828C147.662 33.1635 146.499 32 145.08 32Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M68.0182 108.938H34.5828C33.1635 108.938 32 110.101 32 111.52V144.956C32 146.375 33.1635 147.539 34.5828 147.539H68.0182C69.4375 147.539 70.6009 146.375 70.6009 144.956V111.52C70.5927 110.101 69.4375 108.938 68.0182 108.938Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M145.08 108.938H111.644C110.225 108.938 109.062 110.101 109.062 111.52V144.956C109.062 146.375 110.225 147.539 111.644 147.539H145.08C146.499 147.539 147.662 146.375 147.662 144.956V111.52C147.662 110.101 146.499 108.938 145.08 108.938Z"
+                    fill="white"
+                  />
+                </svg>
+              </div>
+            </div>
+            <div
+              class="flex h-12 flex-col gap-1"
+            >
+              <p
+                class="typo-body2-med text-colors-text-primary"
+              />
+              <p
+                class="typo-body3-reg text-colors-text-secondary"
+              />
+            </div>
+            <button
+              aria-label="btn"
+              class="w-full shadow-xs disabled:pointer-events-none h-10 bg-colors-component-buttons-primary-background text-colors-text-on-brand
+                        hover:gradient-02 
+                        disabled:bg-colors-background-disable disabled:text-colors-foreground-disabled typo-body2-semi flex cursor-pointer items-center justify-center gap-spacing-md rounded-radius-4xl px-spacing-xl py-spacing-md undefined "
+            >
+              <div
+                class="flex items-center justify-center whitespace-nowrap undefined"
+                data-testid="div-inside-button"
+              >
+                <p
+                  class="typo-body3-med text-colors-text-on-brand"
+                />
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

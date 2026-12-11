@@ -1,0 +1,176 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`NFTCard renders correctly 1`] = `
+<div>
+  <div
+    class="relative flex flex-col-reverse items-start justify-start overflow-hidden rounded-[10px] bg-colors-background-secondary bg-clip-border "
+  >
+    <div
+      class="pointer-events-none absolute inset-0 z-20 rounded-[10px] border-2 opacity-0 transition-all undefined"
+    />
+    <div
+      class="false relative z-10 flex w-full flex-col items-start justify-start bg-colors-background-secondary"
+    >
+      <div
+        class="w-full rounded-b-[0px]"
+      >
+        <div
+          class="gradient-rarity-n h-[2px] w-full"
+        />
+        <a
+          aria-label="nft-card-"
+          class="h-full w-full"
+          href="/nft"
+        >
+          <div
+            class="flex cursor-pointer flex-col items-start justify-start gap-1 p-2 desktop:px-3 desktop:pb-3 desktop:pt-3"
+          >
+            <div
+              class="flex w-full flex-row items-center gap-1"
+            >
+              <p
+                class="typo-small-med max-w-[100%] items-center justify-center truncate text-colors-text-primary desktop:typo-body2-med"
+              />
+            </div>
+            <div
+              class="grid w-full grid-cols-2 items-start justify-start"
+            >
+              <div
+                class="w-full"
+              >
+                <p
+                  class="typo-small-reg text-colors-text-secondary"
+                />
+                <p
+                  class="typo-small-med text-colors-text-primary desktop:typo-body2-med"
+                >
+                  -
+                </p>
+              </div>
+              <div
+                class="w-full"
+              >
+                <p
+                  class="typo-small-reg text-colors-text-secondary"
+                />
+                <p
+                  class="typo-small-med text-colors-text-primary desktop:typo-body2-med"
+                >
+                  -
+                </p>
+              </div>
+            </div>
+          </div>
+        </a>
+        <div
+          class="max-h-0 overflow-hidden typo-body2-semi mobile:typo-body3-semi bg-brand-green-600 absolute bottom-[-40px] flex w-full items-center justify-start transition-all ease-in-out mobile:typo-body3-semi desktop:typo-body2-semi desktop:bottom-[-44px]"
+        >
+          <div
+            class="rounded-b-[10px] flex h-full w-full cursor-pointer items-center justify-center text-colors-text-on-brand"
+          />
+        </div>
+      </div>
+    </div>
+    <div
+      class="relative z-0 h-full w-full
+                rounded-[9px] bg-colors-background-secondary"
+    >
+      <a
+        aria-label="nft-card-"
+        class="h-full w-full"
+        href="/nft"
+      >
+        <div
+          class="bottom-3  z-1 absolute flex h-6 w-full cursor-pointer justify-between px-2"
+        >
+          <div
+            class="flex w-full items-center justify-between"
+          >
+            <div
+              class="z-10 flex items-center justify-center gap-spacing-xs rounded-radius-xs px-spacing-md py-spacing-xs max-w-[120px] border border-[#FFFFFF1A] bg-[#16161A52] text-[#FFFFFF] backdrop-blur-[5px] mobile:max-w-[80px]"
+            >
+              <p
+                class="typo-small-reg truncate"
+              >
+                #
+              </p>
+            </div>
+            <div
+              class="z-10 flex items-center justify-center gap-spacing-xs rounded-radius-xs px-spacing-md py-spacing-xs max-w-[120px] border border-[#FFFFFF1A] bg-[#16161A52] text-[#FFFFFF] backdrop-blur-[5px] mobile:max-w-[80px]"
+            >
+              <svg
+                data-testid="card-icon"
+                fill="none"
+                height="12"
+                style="font-size: 12px; color: rgb(255, 255, 255);"
+                viewBox="0 0 12 12"
+                width="12"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <g
+                  clip-path="url(#clip0_1743_5396)"
+                >
+                  <rect
+                    fill="#ffffff"
+                    height="9"
+                    rx="1.5"
+                    width="6.5"
+                    x="0.719727"
+                    y="0.850098"
+                  />
+                  <path
+                    clip-rule="evenodd"
+                    d="M6.55566 10.7503L7.86344 11.0953C8.66445 11.3067 9.48512 10.8286 9.69645 10.0276L11.227 4.2261C11.4383 3.42508 10.9603 2.60441 10.1593 2.39308L8.11965 1.85498V9.25031C8.11965 10.0787 7.44808 10.7503 6.61965 10.7503H6.55566Z"
+                    fill="#ffffff"
+                    fill-rule="evenodd"
+                  />
+                </g>
+                <defs>
+                  <clippath
+                    id="clip0_1743_5396"
+                  >
+                    <rect
+                      fill="#ffffff"
+                      height="12"
+                      width="12"
+                    />
+                  </clippath>
+                </defs>
+              </svg>
+              <p
+                class="typo-small-reg truncate"
+              />
+            </div>
+          </div>
+        </div>
+      </a>
+      <a
+        aria-label="nft-card-"
+        class="h-full w-full"
+        href="/nft"
+      >
+        <div
+          class="relative aspect-square h-full w-full cursor-pointer overflow-hidden"
+        >
+          <div
+            class="relative aspect-square h-full w-full"
+          >
+            <picture>
+              <img
+                alt="nft-card-"
+                class="aspect-square h-full w-full object-cover"
+                data-nimg="1"
+                decoding="async"
+                height="360"
+                src="http://localhost:3000/"
+                style="color: transparent;"
+                width="360"
+              />
+            </picture>
+          </div>
+        </div>
+      </a>
+    </div>
+  </div>
+</div>
+`;

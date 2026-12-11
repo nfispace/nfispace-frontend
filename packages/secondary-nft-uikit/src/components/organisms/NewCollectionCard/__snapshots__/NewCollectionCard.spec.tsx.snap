@@ -1,0 +1,71 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`NewCollectionCard renders correctly 1`] = `
+<div>
+  <a
+    aria-label="new-collection-"
+    href="#"
+  >
+    <div
+      class="overflow-hidden rounded-[10px]"
+    >
+      <div
+        class="relative flex aspect-square w-full items-end rounded-[10px] border border-colors-border-primary p-spacing-xl mobile:p-spacing-md"
+      >
+        <div
+          class="absolute left-0 top-0 z-20 h-full w-full overflow-hidden rounded-[10px] transition-transform duration-300 ease-in-out after:absolute after:h-full after:w-full after:bg-gradient-to-b after:from-[rgba(0,0,0,0)] after:to-[#000000] hover:scale-110 focus:scale-110"
+        >
+          <picture
+            class="relative block h-full w-full"
+          >
+            <img
+              alt="new collection"
+              data-nimg="fill"
+              decoding="async"
+              src="http://localhost:3000/"
+              style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; object-fit: cover; color: transparent;"
+            />
+          </picture>
+        </div>
+        <div
+          class="z-20 flex h-max w-full flex-col"
+        >
+          <div
+            class="relative flex w-fit max-w-full items-center gap-1"
+          >
+            <div
+              class="typo-h3-med w-full truncate text-colors-text-on-brand mobile:typo-body2-med "
+            />
+          </div>
+          <div
+            class="flex h-max w-full justify-between"
+          >
+            <div
+              class="flex flex-col"
+            >
+              <div
+                class="typo-body3-med text-colors-text-tertiary mobile:typo-small-reg"
+              />
+              <div
+                class="typo-body2-reg text-colors-text-tertiary mobile:typo-body3-reg"
+              />
+            </div>
+            <div
+              class="flex flex-col"
+            >
+              <div
+                class="typo-body3-med text-colors-text-tertiary mobile:typo-small-reg"
+              />
+              <div
+                class="typo-body3-med text-colors-text-tertiary mobile:typo-small-reg"
+              >
+                - 
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </a>
+</div>
+`;

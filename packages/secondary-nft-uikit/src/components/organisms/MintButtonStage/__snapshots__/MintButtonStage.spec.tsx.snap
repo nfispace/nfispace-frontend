@@ -1,0 +1,207 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`MintButtonStage renders correctly 1`] = `
+<div>
+  <div
+    class="relative z-30 flex w-full max-w-[880px] flex-col gap-8 overflow-hidden rounded-2xl p-6 tablet:p-4"
+  >
+    <div
+      class="has-[.no-padding]:p-0 mobile:fixed mobile:bottom-0 mobile:left-0 mobile:z-30 mobile:w-full mobile:bg-[#1B1C1BCC] mobile:p-4 mobile:backdrop-blur-[32px] tablet:hidden desktop:hidden"
+    >
+      <div
+        class="flex w-full flex-row items-center gap-4"
+      >
+        <div
+          class="relative flex items-center min-w-[205px] mobile:min-w-[140px] tablet:min-w-[174px]"
+        >
+          <button
+            class="absolute left-6 flex h-[24px] w-[24px] items-center justify-center rounded-md text-[16px] cursor-default"
+            data-input-counter-decrement="quantity-input"
+            id="decrement-button"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="svg-inline--fa fa-minus w-[14px] text-colors-foreground-tertiary"
+              data-icon="minus"
+              data-prefix="fas"
+              focusable="false"
+              role="img"
+              viewBox="0 0 448 512"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M432 256c0 17.7-14.3 32-32 32L48 288c-17.7 0-32-14.3-32-32s14.3-32 32-32l352 0c17.7 0 32 14.3 32 32z"
+                fill="currentColor"
+              />
+            </svg>
+          </button>
+          <input
+            aria-describedby="helper-text-explanation"
+            class="block h-[40px] !border-[#666666] !bg-transparent typo-body2-reg w-full rounded-radius-full border border-colors-border-primary text-center text-[16px] leading-6 text-colors-text-primary outline-none focus:border-colors-border-brand-solid focus:shadow-focus-ring-ring-brand
+                bg-colors-background-primary "
+            id="quantity-input"
+            max="1"
+            min="1"
+            pattern="(?=.*\\\\d)"
+            placeholder="1"
+            required=""
+            type="text"
+            value="1"
+          />
+          <button
+            class="absolute right-6 flex h-[24px] w-[24px] items-center justify-center rounded-md text-[16px] cursor-default"
+            data-input-counter-increment="quantity-input"
+            id="increment-button"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="svg-inline--fa fa-plus w-[14px] text-colors-foreground-tertiary"
+              data-icon="plus"
+              data-prefix="fas"
+              focusable="false"
+              role="img"
+              viewBox="0 0 448 512"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M256 80c0-17.7-14.3-32-32-32s-32 14.3-32 32V224H48c-17.7 0-32 14.3-32 32s14.3 32 32 32H192V432c0 17.7 14.3 32 32 32s32-14.3 32-32V288H400c17.7 0 32-14.3 32-32s-14.3-32-32-32H256V80z"
+                fill="currentColor"
+              />
+            </svg>
+          </button>
+        </div>
+        <button
+          aria-label="btn"
+          class="w-full shadow-xs disabled:pointer-events-none disabled:text-colors-component-toggle-button-foreground-disabled h-[40px] shadow-[0_0_10px_0_rgba(16,24,40,0.04)] disabled:text-colors-component-toggle-button-foreground-disabled bg-colors-component-buttons-primary-background text-colors-text-on-brand
+                        hover:gradient-02 
+                        disabled:bg-colors-background-disable disabled:text-colors-foreground-disabled typo-body2-semi flex cursor-pointer items-center justify-center gap-spacing-md rounded-radius-4xl px-spacing-xl py-spacing-md undefined "
+        >
+          <div
+            class="flex items-center justify-center whitespace-nowrap "
+            data-testid="div-inside-button"
+          />
+        </button>
+      </div>
+    </div>
+    <div
+      class="z-10 flex flex-col gap-spacing-md"
+    >
+      <div
+        class="typo-h4-med text-colors-text-primary mobile:typo-body2-med tablet:typo-body1-med"
+      />
+      <div
+        class="border-t border-[#FFFFFF1A]"
+      />
+      <div
+        class="flex flex-col gap-spacing-xl text-right"
+      >
+        <div
+          class="typo-body3-reg flex items-center justify-between text-colors-text-primary desktop:typo-body2-reg"
+        >
+          <div />
+          <div />
+        </div>
+        <div
+          class="typo-body1-semi flex items-start justify-between text-colors-text-primary tablet:typo-body2-semi"
+        >
+          <div />
+          <div>
+            <div>
+              0 
+            </div>
+            <div
+              class="typo-small-reg text-colors-text-secondary desktop:typo-body3-reg"
+            >
+               ~ 0
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="z-10 flex w-full items-center gap-spacing-xl mobile:hidden"
+    >
+      <div
+        class="relative flex items-center min-w-[205px] mobile:min-w-[140px] tablet:min-w-[174px]"
+      >
+        <button
+          class="absolute left-6 flex h-[24px] w-[24px] items-center justify-center rounded-md text-[16px] cursor-default"
+          data-input-counter-decrement="quantity-input"
+          id="decrement-button"
+          type="button"
+        >
+          <svg
+            aria-hidden="true"
+            class="svg-inline--fa fa-minus w-[14px] text-colors-foreground-tertiary"
+            data-icon="minus"
+            data-prefix="fas"
+            focusable="false"
+            role="img"
+            viewBox="0 0 448 512"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M432 256c0 17.7-14.3 32-32 32L48 288c-17.7 0-32-14.3-32-32s14.3-32 32-32l352 0c17.7 0 32 14.3 32 32z"
+              fill="currentColor"
+            />
+          </svg>
+        </button>
+        <input
+          aria-describedby="helper-text-explanation"
+          class="block h-[40px] !border-[#666666] !bg-transparent typo-body2-reg w-full rounded-radius-full border border-colors-border-primary text-center text-[16px] leading-6 text-colors-text-primary outline-none focus:border-colors-border-brand-solid focus:shadow-focus-ring-ring-brand
+                bg-colors-background-primary "
+          id="quantity-input"
+          max="1"
+          min="1"
+          pattern="(?=.*\\\\d)"
+          placeholder="1"
+          required=""
+          type="text"
+          value="1"
+        />
+        <button
+          class="absolute right-6 flex h-[24px] w-[24px] items-center justify-center rounded-md text-[16px] cursor-default"
+          data-input-counter-increment="quantity-input"
+          id="increment-button"
+          type="button"
+        >
+          <svg
+            aria-hidden="true"
+            class="svg-inline--fa fa-plus w-[14px] text-colors-foreground-tertiary"
+            data-icon="plus"
+            data-prefix="fas"
+            focusable="false"
+            role="img"
+            viewBox="0 0 448 512"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M256 80c0-17.7-14.3-32-32-32s-32 14.3-32 32V224H48c-17.7 0-32 14.3-32 32s14.3 32 32 32H192V432c0 17.7 14.3 32 32 32s32-14.3 32-32V288H400c17.7 0 32-14.3 32-32s-14.3-32-32-32H256V80z"
+              fill="currentColor"
+            />
+          </svg>
+        </button>
+      </div>
+      <button
+        aria-label="btn"
+        class="w-full shadow-xs disabled:pointer-events-none disabled:text-colors-component-toggle-button-foreground-disabled h-[40px] shadow-[0_0_10px_0_rgba(16,24,40,0.04)] disabled:text-colors-component-toggle-button-foreground-disabled bg-colors-component-buttons-primary-background text-colors-text-on-brand
+                        hover:gradient-02 
+                        disabled:bg-colors-background-disable disabled:text-colors-foreground-disabled typo-body2-semi flex cursor-pointer items-center justify-center gap-spacing-md rounded-radius-4xl px-spacing-xl py-spacing-md undefined "
+      >
+        <div
+          class="flex items-center justify-center whitespace-nowrap "
+          data-testid="div-inside-button"
+        />
+      </button>
+    </div>
+    <div
+      class="z-10 mt-[-24px] w-full mobile:mt-[-16px] mobile:text-right tablet:text-right desktop:text-left"
+    />
+    <div
+      class="absolute left-0 top-0 h-full w-full bg-[#1B1C1B]/56 opacity-80 backdrop-blur-[60.7px]"
+    />
+  </div>
+</div>
+`;

@@ -1,0 +1,76 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`LoadingModal renders correctly 1`] = `
+<div>
+  <div
+    class="fixed left-0 right-0 top-0 z-[999] h-full w-full  invisible"
+  >
+    <div
+      class="absolute z-0 min-h-full w-full cursor-pointer bg-black bg-opacity-25"
+    />
+    <div
+      class="absolute z-10 flex h-full w-full items-center justify-center overflow-x-hidden overflow-y-scroll mobile:overflow-y-hidden undefined"
+    >
+      <div
+        class="no-scrollbar relative max-h-full  transform transition-[transform,opacity] ease-out translate-y-[20vh] opacity-0 duration-150"
+      >
+        <div
+          class="grid  min-w-[300px] grid-rows-[max-content_1fr] rounded-b-radius-2xl rounded-t-radius-2xl bg-colors-component-buttons-secondary-foreground-hover transition-all ease-in-out mobile:h-fit mobile:max-h-screen  w-full p-spacing-4xl"
+        >
+          <div
+            class="flex items-start justify-between  undefined"
+          >
+            <button
+              aria-label="button x mark"
+              class="ms-auto inline-flex h-8 w-8 items-center justify-center rounded-lg bg-transparent"
+              data-modal-hide="default-modal"
+              type="button"
+            >
+              <svg
+                aria-hidden="true"
+                class="svg-inline--fa fa-xmark h-[36px] w-[15px] text-colors-text-tertiary undefined"
+                data-icon="xmark"
+                data-prefix="fas"
+                focusable="false"
+                role="img"
+                viewBox="0 0 384 512"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M342.6 150.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L192 210.7 86.6 105.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L146.7 256 41.4 361.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L192 301.3 297.4 406.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L237.3 256 342.6 150.6z"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
+          </div>
+          <div
+            class="flex flex-col items-center gap-spacing-3xl px-[24px] py-[22px] desktop:px-[24px] desktop:py-[6px]"
+          >
+            <div
+              class="gradient-02 relative flex h-12 w-12 animate-spin items-center justify-center rounded-full shadow-[0_2px_6px_0_#24C4A133]"
+              data-testid="circle-loading-icon"
+            >
+              <div
+                class="absolute -left-1 -top-1 h-6 w-6 bg-colors-component-buttons-secondary-foreground-hover"
+              />
+              <div
+                class="h-10 w-10 rounded-full bg-colors-component-buttons-secondary-foreground-hover"
+              />
+            </div>
+            <div
+              class="flex flex-col items-center gap-spacing-xs"
+            >
+              <div
+                class="typo-body3-semi text-colors-text-primary"
+              />
+              <div
+                class="typo-body3-reg text-colors-text-primary text-opacity-50"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

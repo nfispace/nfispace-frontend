@@ -1,0 +1,8 @@
+{
+	"packages": [
+		"packages/secondary-nft",
+		"packages/secondary-nft-uikit"
+	],
+	"version": "0.0.0",
+	"npmClient": "yarn"
+}

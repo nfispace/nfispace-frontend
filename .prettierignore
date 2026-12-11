@@ -1,0 +1,16 @@
+# Ignore artifacts:
+
+dist
+build
+out
+openapi
+
+# Dependency directories
+
+node_modules/
+
+# file
+
+_.yml
+_.lock
+\*.env

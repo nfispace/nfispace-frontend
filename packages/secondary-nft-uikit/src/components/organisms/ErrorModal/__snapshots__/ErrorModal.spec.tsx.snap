@@ -1,0 +1,73 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`ErrorModal renders correctly 1`] = `
+<div>
+  <div
+    class="fixed left-0 right-0 top-0 z-[999] h-full w-full  invisible"
+  >
+    <div
+      class="absolute z-0 min-h-full w-full cursor-pointer bg-black bg-opacity-25"
+    />
+    <div
+      class="absolute z-10 flex h-full w-full items-center justify-center overflow-x-hidden overflow-y-scroll mobile:overflow-y-hidden undefined"
+    >
+      <div
+        class="no-scrollbar relative max-h-full  transform transition-[transform,opacity] ease-out translate-y-[20vh] opacity-0 duration-150"
+      >
+        <div
+          class="grid  min-w-[300px] grid-rows-[max-content_1fr] rounded-b-radius-2xl rounded-t-radius-2xl bg-colors-component-buttons-secondary-foreground-hover transition-all ease-in-out mobile:h-fit mobile:max-h-screen  w-full p-spacing-4xl"
+        >
+          <div
+            class="flex w-full flex-col gap-spacing-3xl tablet:w-[300px] desktop:w-[300px]"
+          >
+            <div
+              class="flex flex-col items-center gap-spacing-xl"
+            >
+              <svg
+                data-testid="x-mark-icon"
+                fill="none"
+                height="60"
+                style="font-size: 60px;"
+                viewBox="0 0 60 61"
+                width="60"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M20.5078 21.0078C21.5625 19.9531 23.3203 19.9531 24.375 21.0078L29.8828 26.6328L35.5078 21.0078C36.5625 19.9531 38.3203 19.9531 39.375 21.0078C40.5469 22.1797 40.5469 23.9375 39.375 24.9922L33.8672 30.5L39.375 36.0078C40.5469 37.1797 40.5469 38.9375 39.375 39.9922C38.3203 41.1641 36.5625 41.1641 35.5078 39.9922L29.8828 34.4844L24.375 39.9922C23.3203 41.1641 21.5625 41.1641 20.5078 39.9922C19.3359 38.9375 19.3359 37.1797 20.5078 36.0078L26.0156 30.5L20.5078 24.9922C19.3359 23.9375 19.3359 22.1797 20.5078 21.0078ZM60 30.5C60 47.1406 46.5234 60.5 30 60.5C13.3594 60.5 0 47.1406 0 30.5C0 13.9766 13.3594 0.5 30 0.5C46.5234 0.5 60 13.9766 60 30.5ZM30 6.125C16.5234 6.125 5.625 17.1406 5.625 30.5C5.625 43.9766 16.5234 54.875 30 54.875C43.3594 54.875 54.375 43.9766 54.375 30.5C54.375 17.1406 43.3594 6.125 30 6.125Z"
+                  fill="var(--colors-foreground-error-primary)"
+                />
+              </svg>
+              <div
+                class="flex flex-col items-center gap-spacing-md"
+              >
+                <p
+                  class="typo-h4-semi text-center text-colors-text-primary"
+                />
+                <p
+                  class="typo-body2-reg text-center tracking-[-0.02em] text-colors-text-secondary"
+                />
+              </div>
+            </div>
+            <button
+              aria-label="btn"
+              class="w-full shadow-xs disabled:pointer-events-none h-[48px] border border-colors-component-buttons-secondary-border bg-colors-background-primary text-colors-component-buttons-secondary-foreground
+                        hover:border-colors-component-buttons-secondary-border hover:bg-colors-background-secondary hover:text-colors-text-primary
+                        disabled:border-colors-border-disabled disabled:bg-colors-background-disable disabled:text-colors-foreground-disabled typo-body2-semi flex cursor-pointer items-center justify-center gap-spacing-md rounded-radius-4xl px-spacing-xl py-spacing-md h-[48px] w-full rounded-radius-4xl bg-colors-component-buttons-primary-background shadow-shadow-xs hover:bg-colors-component-buttons-primary-background "
+              id="received-modal-received-btn-close"
+            >
+              <div
+                class="flex items-center justify-center whitespace-nowrap undefined"
+                data-testid="div-inside-button"
+              >
+                <p
+                  class="typo-body2-semi text-colors-text-on-brand"
+                />
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

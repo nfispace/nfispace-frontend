@@ -1,0 +1,125 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`TosAndPrivacyNoticeModal renders correctly 1`] = `
+<div>
+  <div
+    class="fixed left-0 right-0 top-0 z-[999] h-full w-full  invisible"
+  >
+    <div
+      class="absolute z-0 min-h-full w-full cursor-pointer bg-black bg-opacity-25"
+    />
+    <div
+      class="absolute z-10 flex h-full w-full items-center justify-center overflow-x-hidden overflow-y-scroll mobile:overflow-y-hidden mobile:!overflow-y-scroll"
+    >
+      <div
+        class="no-scrollbar relative max-h-full  "
+      >
+        <div
+          class="grid  min-w-[300px] grid-rows-[max-content_1fr] rounded-b-radius-2xl rounded-t-radius-2xl bg-colors-component-buttons-secondary-foreground-hover transition-all ease-in-out mobile:h-fit mobile:max-h-screen  w-full desktop:max-w-[650px] p-spacing-4xl mobile:p-spacing-3xl mobile:!max-h-fit"
+        >
+          <div
+            class="relative flex w-full flex-col items-center justify-start p-spacing-none"
+          >
+            <div
+              class="flex w-full flex-col items-start justify-start"
+            >
+              <div
+                class="flex w-full flex-col  border-b border-colors-border-primary pb-spacing-xl"
+              >
+                <p
+                  class="typo-h3-semi text-colors-text-primary mobile:typo-h4-semi"
+                />
+                <p
+                  class="typo-small-reg text-colors-text-secondary"
+                >
+                   
+                </p>
+              </div>
+              <div
+                class="consent-proposal-modal mobile-w-[100%] mt-spacing-lg h-[572px] max-h-[50vh] max-w-[100%] overflow-y-scroll  break-words text-colors-text-primary dark:typo-body3-reg"
+              />
+            </div>
+            <button
+              class="my-6 flex cursor-pointer flex-row items-center gap-[7px] rounded-[816px] bg-colors-foreground-primary px-4 py-2"
+            >
+              <svg
+                data-testid="arrow-down-icon"
+                fill="none"
+                height="10"
+                style="font-size: 10px;"
+                viewBox="0 0 24 24"
+                width="10"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M10.6211 20.1328C11.1094 20.6211 11.9023 20.6211 12.3906 20.1328L18.6406 13.8828C19.1289 13.3945 19.1289 12.6016 18.6406 12.1133C18.1523 11.625 17.3594 11.625 16.8711 12.1133L12.7539 16.2344V4.25C12.7539 3.55859 12.1953 3 11.5039 3C10.8125 3 10.2539 3.55859 10.2539 4.25V16.2305L6.13672 12.1172C5.64844 11.6289 4.85547 11.6289 4.36719 12.1172C3.87891 12.6055 3.87891 13.3984 4.36719 13.8867L10.6172 20.1367L10.6211 20.1328Z"
+                  fill="var(--colors-text-primary)"
+                />
+              </svg>
+              <p
+                class="typo-small-reg  text-colors-text-primary"
+              >
+                secondary:COMMON_SCROLL_DOWN_TO_BOTTOM
+              </p>
+            </button>
+            <div
+              class="mb-spacing-3xl flex w-full gap-spacing-md"
+            >
+              <label
+                class="relative flex w-fit cursor-pointer items-center justify-center"
+              >
+                <input
+                  aria-checked="mixed"
+                  class="border border-colors-foreground-secondary h-4 w-4 appearance-none rounded-radius-xs"
+                  id="undefined-checkbox-custom"
+                  type="checkbox"
+                />
+                <span
+                  class="checkbox-black absolute opacity-0"
+                >
+                  <svg
+                    data-testid="check-icon"
+                    fill="none"
+                    height="12"
+                    style="font-size: 12px;"
+                    viewBox="0 0 14 14"
+                    width="12"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M11.6666 3.5L5.24998 9.91667L2.33331 7"
+                      stroke="var(--colors-foreground-secondary)"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                    />
+                  </svg>
+                </span>
+              </label>
+              <span
+                class="typo-body3-reg cursor-pointer text-colors-text-primary"
+              />
+            </div>
+            <button
+              aria-label="btn"
+              class="w-full shadow-xs disabled:pointer-events-none h-12 bg-colors-component-buttons-primary-background text-colors-text-on-brand
+                        hover:gradient-02 
+                        disabled:bg-colors-background-disable disabled:text-colors-foreground-disabled typo-body2-semi flex cursor-pointer items-center justify-center gap-spacing-md rounded-radius-4xl px-spacing-xl py-spacing-md undefined "
+              disabled=""
+            >
+              <div
+                class="flex items-center justify-center whitespace-nowrap undefined"
+                data-testid="div-inside-button"
+              >
+                <span
+                  class="typo-body2-semi"
+                />
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

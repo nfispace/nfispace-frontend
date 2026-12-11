@@ -1,0 +1,104 @@
+{
+  "spacing-none": {
+    "value": "{spacing.0}",
+    "type": "dimension",
+    "parent": "3.Spacing/Mode 1",
+    "description": ""
+  },
+  "spacing-xxs": {
+    "value": "{spacing.0․5}",
+    "type": "dimension",
+    "parent": "3.Spacing/Mode 1",
+    "description": ""
+  },
+  "spacing-xs": {
+    "value": "{spacing.1}",
+    "type": "dimension",
+    "parent": "3.Spacing/Mode 1",
+    "description": ""
+  },
+  "spacing-sm": {
+    "value": "{spacing.1․5}",
+    "type": "dimension",
+    "parent": "3.Spacing/Mode 1",
+    "description": ""
+  },
+  "spacing-md": {
+    "value": "{spacing.2}",
+    "type": "dimension",
+    "parent": "3.Spacing/Mode 1",
+    "description": ""
+  },
+  "spacing-lg": {
+    "value": "{spacing.3}",
+    "type": "dimension",
+    "parent": "3.Spacing/Mode 1",
+    "description": ""
+  },
+  "spacing-xl": {
+    "value": "{spacing.4}",
+    "type": "dimension",
+    "parent": "3.Spacing/Mode 1",
+    "description": ""
+  },
+  "spacing-2xl": {
+    "value": "{spacing.5}",
+    "type": "dimension",
+    "parent": "3.Spacing/Mode 1",
+    "description": ""
+  },
+  "spacing-3xl": {
+    "value": "{spacing.6}",
+    "type": "dimension",
+    "parent": "3.Spacing/Mode 1",
+    "description": ""
+  },
+  "spacing-4xl": {
+    "value": "{spacing.8}",
+    "type": "dimension",
+    "parent": "3.Spacing/Mode 1",
+    "description": ""
+  },
+  "spacing-5xl": {
+    "value": "{spacing.10}",
+    "type": "dimension",
+    "parent": "3.Spacing/Mode 1",
+    "description": ""
+  },
+  "spacing-6xl": {
+    "value": "{spacing.12}",
+    "type": "dimension",
+    "parent": "3.Spacing/Mode 1",
+    "description": ""
+  },
+  "spacing-7xl": {
+    "value": "{spacing.16}",
+    "type": "dimension",
+    "parent": "3.Spacing/Mode 1",
+    "description": ""
+  },
+  "spacing-8xl": {
+    "value": "{spacing.20}",
+    "type": "dimension",
+    "parent": "3.Spacing/Mode 1",
+    "description": ""
+  },
+  "spacing-9xl": {
+    "value": "{spacing.24}",
+    "type": "dimension",
+    "parent": "3.Spacing/Mode 1",
+    "description": ""
+  },
+  "spacing-10xl": {
+    "value": "{spacing.32}",
+    "type": "dimension",
+    "parent": "3.Spacing/Mode 1",
+    "description": ""
+  },
+  "spacing-11xl": {
+    "value": "{spacing.40}",
+    "type": "dimension",
+    "parent": "3.Spacing/Mode 1",
+    "description": ""
+  }
+}

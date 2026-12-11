@@ -1,0 +1,74 @@
+{
+  "width-xxs": {
+    "value": "{spacing.80}",
+    "type": "dimension",
+    "parent": "4.Widths/Mode 1",
+    "description": ""
+  },
+  "width-xs": {
+    "value": "{spacing.96}",
+    "type": "dimension",
+    "parent": "4.Widths/Mode 1",
+    "description": ""
+  },
+  "width-sm": {
+    "value": "{spacing.96}",
+    "type": "dimension",
+    "parent": "4.Widths/Mode 1",
+    "description": ""
+  },
+  "width-md": {
+    "value": "{spacing.120}",
+    "type": "dimension",
+    "parent": "4.Widths/Mode 1",
+    "description": ""
+  },
+  "width-lg": {
+    "value": "{spacing.140}",
+    "type": "dimension",
+    "parent": "4.Widths/Mode 1",
+    "description": ""
+  },
+  "width-xl": {
+    "value": "{spacing.160}",
+    "type": "dimension",
+    "parent": "4.Widths/Mode 1",
+    "description": ""
+  },
+  "width-2xl": {
+    "value": "{spacing.192}",
+    "type": "dimension",
+    "parent": "4.Widths/Mode 1",
+    "description": ""
+  },
+  "width-3xl": {
+    "value": "{spacing.320}",
+    "type": "dimension",
+    "parent": "4.Widths/Mode 1",
+    "description": ""
+  },
+  "width-4xl": {
+    "value": "{spacing.360}",
+    "type": "dimension",
+    "parent": "4.Widths/Mode 1",
+    "description": ""
+  },
+  "width-5xl": {
+    "value": "{spacing.400}",
+    "type": "dimension",
+    "parent": "4.Widths/Mode 1",
+    "description": ""
+  },
+  "width-6xl": {
+    "value": "{spacing.480}",
+    "type": "dimension",
+    "parent": "4.Widths/Mode 1",
+    "description": ""
+  },
+  "paragraph-max-width": {
+    "value": "{spacing.180}",
+    "type": "dimension",
+    "parent": "4.Widths/Mode 1",
+    "description": ""
+  }
+}

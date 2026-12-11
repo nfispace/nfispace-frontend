@@ -1,0 +1,19 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Banner renders correctly 1`] = `
+<div>
+  <div
+    class="max-h-[707px] w-full mobile:aspect-[430/220] tablet:aspect-[768/300] desktop:aspect-[1440/470]"
+  >
+    <div
+      class="react-multi-carousel-list  "
+      dir="ltr"
+    >
+      <ul
+        class="react-multi-carousel-track "
+        style="transition: none; overflow: unset; transform: translate3d(0px,0,0);"
+      />
+    </div>
+  </div>
+</div>
+`;
