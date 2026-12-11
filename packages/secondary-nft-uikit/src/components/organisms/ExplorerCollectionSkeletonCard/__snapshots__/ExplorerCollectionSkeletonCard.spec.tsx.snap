@@ -1,0 +1,97 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`ExplorerCollectionSkeletonCard renders correctly 1`] = `
+<div>
+  <div
+    class="relative aspect-square h-auto w-full max-w-[500px] cursor-pointer flex-col overflow-hidden rounded-[10px] tablet:aspect-[352/274] desktop:aspect-[324/254]"
+  >
+    <div
+      class="absolute h-full w-full overflow-hidden"
+    >
+      <div
+        class="h-full bg-zinc-900 object-cover"
+      />
+    </div>
+    <div
+      class="absolute flex h-full w-full flex-col items-center justify-center gap-6 px-[16px] pb-[14px] pt-[24px] mobile:gap-[14px] tablet:px-[20px] tablet:py-[39px] desktop:px-[20px] desktop:py-[39px]"
+    >
+      <div
+        class="flex w-full flex-col items-center gap-spacing-md"
+      >
+        <div
+          class="relative aspect-square overflow-hidden rounded-radius-sm mobile:w-[41.88%] tablet:h-[100px] tablet:w-[100px] desktop:w-[25%] desktop:max-w-[80px]"
+        >
+          <div
+            class="h-full animate-pulse bg-zinc-800 object-cover"
+          />
+        </div>
+        <div
+          class=" animate-pulse"
+          data-testid="skeleton-container"
+        >
+          <div
+            class="bg-zinc-800 h-[24px] w-[80px] relative"
+            data-testid="skeleton-square"
+            style="height: 16px;"
+          />
+        </div>
+      </div>
+      <div
+        class="flex w-full flex-row items-center gap-2 tablet:p-2 desktop:p-1"
+      >
+        <div
+          class="flex w-full flex-col items-center gap-1.5 rounded-radius-xs"
+        >
+          <div
+            class=" animate-pulse"
+            data-testid="skeleton-container"
+          >
+            <div
+              class="bg-zinc-800 h-[18px] w-[60px] relative"
+              data-testid="skeleton-square"
+              style="height: 12px;"
+            />
+          </div>
+          <div
+            class=" animate-pulse"
+            data-testid="skeleton-container"
+          >
+            <div
+              class="bg-zinc-800 h-[18px] w-[60px] relative"
+              data-testid="skeleton-square"
+              style="height: 12px;"
+            />
+          </div>
+        </div>
+        <div
+          class="h-6 border-r border-r-zinc-800"
+        />
+        <div
+          class="flex w-full flex-col items-center gap-1.5 rounded-radius-xs"
+        >
+          <div
+            class=" animate-pulse"
+            data-testid="skeleton-container"
+          >
+            <div
+              class="bg-zinc-800 h-[18px] w-[60px] relative"
+              data-testid="skeleton-square"
+              style="height: 12px;"
+            />
+          </div>
+          <div
+            class=" animate-pulse"
+            data-testid="skeleton-container"
+          >
+            <div
+              class="bg-zinc-800 h-[18px] w-[60px] relative"
+              data-testid="skeleton-square"
+              style="height: 12px;"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

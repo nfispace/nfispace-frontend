@@ -1,0 +1,117 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`NFTDropFooter renders correctly 1`] = `
+<div>
+  <footer
+    class="fixed bottom-0 left-0 z-30 flex h-[72px] w-full flex-row items-center justify-center bg-[#1B1C1B]/80 px-12 py-4 backdrop-blur-[32px] mobile:hidden"
+  >
+    <div
+      class="relative flex w-full max-w-[1920px] flex-row justify-between"
+    >
+      <div
+        class="group"
+      />
+      <div
+        class="flex flex-row items-center"
+      >
+        <div
+          class="mr-6 flex flex-row gap-2"
+        >
+          <p
+            class="typo-body2-reg text-colors-text-tertiary"
+          >
+            Mint price
+          </p>
+          <p
+            class="typo-body2-semi text-colors-text-primary"
+          >
+            0.1 ETH
+          </p>
+        </div>
+        <div
+          class="mr-4"
+        >
+          <div
+            class="relative flex items-center min-w-[140px] max-h-[40px] tablet:max-w-[140px] tablet:min-w-[100px]"
+          >
+            <button
+              class="absolute left-6 flex h-[24px] w-[24px] items-center justify-center rounded-md text-[16px] cursor-default"
+              data-input-counter-decrement="quantity-input"
+              id="decrement-button"
+              type="button"
+            >
+              <svg
+                aria-hidden="true"
+                class="svg-inline--fa fa-minus w-[14px] text-colors-foreground-tertiary"
+                data-icon="minus"
+                data-prefix="fas"
+                focusable="false"
+                role="img"
+                viewBox="0 0 448 512"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M432 256c0 17.7-14.3 32-32 32L48 288c-17.7 0-32-14.3-32-32s14.3-32 32-32l352 0c17.7 0 32 14.3 32 32z"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
+            <input
+              aria-describedby="helper-text-explanation"
+              class="block h-[40px] bg-transparent typo-body2-reg w-full rounded-radius-full border border-colors-border-primary text-center text-[16px] leading-6 text-colors-text-primary outline-none focus:border-colors-border-brand-solid focus:shadow-focus-ring-ring-brand
+                bg-colors-background-primary "
+              id="quantity-input"
+              max="5"
+              min="1"
+              pattern="(?=.*\\\\d)"
+              placeholder="5"
+              required=""
+              type="text"
+              value="1"
+            />
+            <button
+              class="absolute right-6 flex h-[24px] w-[24px] items-center justify-center rounded-md text-[16px] "
+              data-input-counter-increment="quantity-input"
+              id="increment-button"
+              type="button"
+            >
+              <svg
+                aria-hidden="true"
+                class="svg-inline--fa fa-plus w-[14px] text-colors-text-secondary"
+                data-icon="plus"
+                data-prefix="fas"
+                focusable="false"
+                role="img"
+                viewBox="0 0 448 512"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M256 80c0-17.7-14.3-32-32-32s-32 14.3-32 32V224H48c-17.7 0-32 14.3-32 32s14.3 32 32 32H192V432c0 17.7 14.3 32 32 32s32-14.3 32-32V288H400c17.7 0 32-14.3 32-32s-14.3-32-32-32H256V80z"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <button
+          aria-label="btn"
+          class="min-w-[180px] max-h-[40px] shadow-xs disabled:pointer-events-none h-12 bg-colors-component-buttons-primary-background text-colors-text-on-brand
+                        hover:gradient-02 
+                        disabled:bg-colors-background-disable disabled:text-colors-foreground-disabled typo-body2-semi flex cursor-pointer items-center justify-center gap-spacing-md rounded-radius-4xl px-spacing-xl py-spacing-md undefined "
+        >
+          <div
+            class="flex items-center justify-center whitespace-nowrap undefined"
+            data-testid="div-inside-button"
+          >
+            <p
+              class="typo-body2-semi"
+            >
+              Mint
+            </p>
+          </div>
+        </button>
+      </div>
+    </div>
+  </footer>
+</div>
+`;

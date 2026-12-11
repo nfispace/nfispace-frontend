@@ -1,0 +1,73 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`ShareModal renders correctly 1`] = `
+<div>
+  <div
+    class="fixed left-0 right-0 top-0 z-[999] h-full w-full  invisible"
+  >
+    <div
+      class="absolute z-0 min-h-full w-full cursor-pointer bg-black bg-opacity-25"
+    />
+    <div
+      class="absolute z-10 flex h-full w-full items-center justify-center overflow-x-hidden overflow-y-scroll mobile:overflow-y-hidden undefined"
+    >
+      <div
+        class="no-scrollbar relative max-h-full  transform transition-[transform,opacity] ease-out translate-y-[20vh] opacity-0 duration-150"
+      >
+        <div
+          class="grid  min-w-[300px] grid-rows-[max-content_1fr] rounded-b-radius-2xl rounded-t-radius-2xl bg-colors-component-buttons-secondary-foreground-hover transition-all ease-in-out mobile:h-fit mobile:max-h-screen  mobile:p-6 mobile:mx-4 p-spacing-4xl"
+        >
+          <div
+            class="flex items-start justify-between  undefined"
+          >
+            <button
+              aria-label="button x mark"
+              class="ms-auto inline-flex h-8 w-8 items-center justify-center rounded-lg bg-transparent"
+              data-modal-hide="default-modal"
+              type="button"
+            >
+              <svg
+                aria-hidden="true"
+                class="svg-inline--fa fa-xmark h-[36px] w-[15px] text-colors-text-tertiary undefined"
+                data-icon="xmark"
+                data-prefix="fas"
+                focusable="false"
+                role="img"
+                viewBox="0 0 384 512"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M342.6 150.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L192 210.7 86.6 105.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L146.7 256 41.4 361.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L192 301.3 297.4 406.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L237.3 256 342.6 150.6z"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
+          </div>
+          <div
+            class="mt-8 flex min-w-[120px] items-center gap-[8px] rounded-[48px] bg-colors-background-disable py-2 pl-6 pr-2 tablet:max-w-[416px] desktop:max-w-[416px]"
+          >
+            <div
+              class="typo-body2-reg max-w-full truncate text-colors-text-primary"
+            />
+            <button
+              aria-label="btn"
+              class="w-[83px] shadow-xs disabled:pointer-events-none h-[36px] border border-colors-component-buttons-secondary-border bg-colors-background-primary text-colors-component-buttons-secondary-foreground
+                        hover:border-colors-component-buttons-secondary-border hover:bg-colors-background-secondary hover:text-colors-text-primary
+                        disabled:border-colors-border-disabled disabled:bg-colors-background-disable disabled:text-colors-foreground-disabled typo-body2-semi flex cursor-pointer items-center justify-center gap-spacing-md rounded-radius-4xl px-spacing-xl py-spacing-md !rounded-radius-3xl !border-colors-border-primary bg-colors-background-tertiary !px-spacing-3xl !py-spacing-md "
+            >
+              <div
+                class="flex items-center justify-center whitespace-nowrap undefined"
+                data-testid="div-inside-button"
+              >
+                <span
+                  class="typo-body3-med text-colors-text-primary"
+                />
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

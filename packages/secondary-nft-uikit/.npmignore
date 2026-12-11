@@ -1,0 +1,16 @@
+.prettierrc
+.prettierignore
+.gitignore
+.github
+.idea
+.storybook
+.husky
+.eslintignore
+.editorconfig
+CNAME
+tsconfig.json
+
+node_modules
+src
+build
+docs

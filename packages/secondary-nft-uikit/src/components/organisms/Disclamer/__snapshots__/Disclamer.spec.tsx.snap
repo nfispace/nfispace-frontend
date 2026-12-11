@@ -1,0 +1,75 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Disclamer renders correctly 1`] = `
+<div>
+  <div
+    class="fixed left-0 right-0 top-0 z-[999] h-full w-full  invisible"
+  >
+    <div
+      class="absolute z-0 min-h-full w-full cursor-pointer bg-black bg-opacity-25"
+    />
+    <div
+      class="absolute z-10 flex h-full w-full items-center justify-center overflow-x-hidden overflow-y-scroll mobile:overflow-y-hidden undefined"
+    >
+      <div
+        class="no-scrollbar relative max-h-full  transform transition-[transform,opacity] ease-out translate-y-[20vh] opacity-0 duration-150"
+      >
+        <div
+          class="grid  min-w-[300px] grid-rows-[max-content_1fr] rounded-b-radius-2xl rounded-t-radius-2xl bg-colors-component-buttons-secondary-foreground-hover transition-all ease-in-out mobile:h-fit mobile:max-h-screen  min-w-[364px] w-[364px] p-spacing-4xl"
+        >
+          <div
+            class="flex h-full w-full flex-col items-center justify-center gap-spacing-3xl"
+          >
+            <div
+              class="flex h-max w-full flex-col items-center justify-center gap-4 text-center"
+            >
+              <svg
+                data-testid="exclamation-icon"
+                fill="none"
+                height="60"
+                viewBox="0 0 60 60"
+                width="60"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M30 56.25C15.5025 56.25 3.75 44.4975 3.75 30C3.75 15.5025 15.5025 3.75 30 3.75C44.4975 3.75 56.25 15.5025 56.25 30C56.25 44.4975 44.4975 56.25 30 56.25ZM30 60C46.5685 60 60 46.5685 60 30C60 13.4315 46.5685 0 30 0C13.4315 0 0 13.4315 0 30C0 46.5685 13.4315 60 30 60Z"
+                  fill="var(--colors-foreground-warning-secondary)"
+                />
+                <path
+                  d="M26.2558 41.25C26.2558 39.1789 27.9347 37.5 30.0058 37.5C32.0768 37.5 33.7558 39.1789 33.7558 41.25C33.7558 43.3211 32.0768 45 30.0058 45C27.9347 45 26.2558 43.3211 26.2558 41.25Z"
+                  fill="var(--colors-foreground-warning-secondary)"
+                />
+                <path
+                  d="M26.6231 18.7314C26.4234 16.7336 27.9922 15 30 15C32.0078 15 33.5766 16.7336 33.3769 18.7314L32.0616 31.8843C31.9557 32.9434 31.0644 33.75 30 33.75C28.9356 33.75 28.0443 32.9434 27.9384 31.8843L26.6231 18.7314Z"
+                  fill="var(--colors-foreground-warning-secondary)"
+                />
+              </svg>
+              <div
+                class="flex flex-col items-center justify-center gap-2"
+              >
+                <p
+                  class="typo-h4-semi text-wrap text-colors-text-primary"
+                />
+                <p
+                  class="typo-body2-reg text-colors-text-secondary"
+                />
+              </div>
+            </div>
+            <button
+              aria-label="Close Disclamer"
+              class="w-full shadow-xs disabled:pointer-events-none h-12 bg-colors-component-buttons-primary-background text-colors-text-on-brand
+                        hover:gradient-02 
+                        disabled:bg-colors-background-disable disabled:text-colors-foreground-disabled typo-body2-semi flex cursor-pointer items-center justify-center gap-spacing-md rounded-radius-4xl px-spacing-xl py-spacing-md undefined "
+            >
+              <div
+                class="flex items-center justify-center whitespace-nowrap undefined"
+                data-testid="div-inside-button"
+              />
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

@@ -1,0 +1,369 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`MakeOfferModal renders correctly 1`] = `
+<div>
+  <div
+    class="fixed left-0 right-0 top-0 z-[999] h-full w-full mobile:items-end mobile:justify-center tablet:items-end tablet:justify-center invisible"
+  >
+    <div
+      class="absolute z-0 min-h-full w-full cursor-pointer bg-black bg-opacity-25"
+    />
+    <div
+      class="absolute z-10 flex h-full w-full items-center justify-center overflow-x-hidden overflow-y-scroll mobile:overflow-y-hidden undefined"
+    >
+      <div
+        class="no-scrollbar relative max-h-full mobile:w-full tablet:w-full mobile:!max-h-[100dvh] tablet:!max-h-[100dvh] transform transition-[transform,opacity] ease-out translate-y-[20vh] opacity-0 duration-150"
+      >
+        <div
+          class="grid max-h-[100dvh] min-w-[300px] grid-rows-[max-content_1fr] rounded-b-radius-2xl rounded-t-radius-2xl bg-colors-component-buttons-secondary-foreground-hover transition-all ease-in-out mobile:h-fit mobile:max-h-screen  w-full py-spacing-3xl px-spacing-4xl mobile:px-spacing-xl mobile:rounded-b-none tablet:rounded-b-none "
+        >
+          <div
+            class="flex items-center  justify-between  undefined"
+          >
+            <span
+              class="typo-h3-semi text-colors-text-primary"
+            />
+            <button
+              aria-label="button x mark"
+              class="ms-auto inline-flex h-8 w-8 items-center justify-center rounded-lg bg-transparent"
+              data-modal-hide="default-modal"
+              type="button"
+            >
+              <svg
+                aria-hidden="true"
+                class="svg-inline--fa fa-xmark h-[36px] w-[15px] text-colors-text-tertiary undefined"
+                data-icon="xmark"
+                data-prefix="fas"
+                focusable="false"
+                role="img"
+                viewBox="0 0 384 512"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M342.6 150.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L192 210.7 86.6 105.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L146.7 256 41.4 361.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L192 301.3 297.4 406.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L237.3 256 342.6 150.6z"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
+          </div>
+          <div
+            class="no-scrollbar flex h-full w-full flex-col items-start justify-between overflow-scroll mobile:pb-[160px]"
+          >
+            <div
+              class="flex w-full flex-col items-start justify-start gap-spacing-3xl px-0 pt-6"
+            >
+              <div
+                class="flex w-full items-center justify-start gap-spacing-3xl"
+              >
+                <section
+                  class="undefined"
+                  data-testid="avatar-link"
+                >
+                  <div
+                    class="w-[100px] h-[100px] aspect-square rounded-xl object-cover"
+                  >
+                    <p>
+                      Image not available
+                    </p>
+                  </div>
+                </section>
+                <div
+                  class="inline-block min-w-0 gap-spacing-xs text-left desktop:max-w-[350px]"
+                >
+                  <p
+                    class="typo-h4-semi truncate text-colors-text-primary mobile:line-clamp-1"
+                  />
+                  <p
+                    class="typo-body2-reg inline-flex items-center justify-center gap-1 align-middle text-colors-text-secondary"
+                  />
+                </div>
+              </div>
+              <div
+                class="flex w-full flex-col items-start justify-start gap-spacing-xl rounded-lg border border-colors-border-tertiary p-4 mobile:pb-6"
+              >
+                <div
+                  class="flex w-full flex-col items-start gap-spacing-xl"
+                >
+                  <p
+                    class="typo-body2-semi text-colors-text-primary"
+                  />
+                </div>
+                <div
+                  class="grid w-full grid-cols-5 items-start justify-start gap-spacing-xl mobile:flex mobile:flex-col"
+                >
+                  <div
+                    class="col-span-3 flex w-full flex-col items-start justify-start gap-spacing-xl"
+                  >
+                    <p
+                      class="typo-body2-semi flex items-center justify-start gap-4 text-colors-text-primary"
+                    />
+                    <div
+                      class="relative flex h-max flex-col gap-spacing-md w-full"
+                    >
+                      <div
+                        class="flex cursor-pointer items-center justify-center gap-spacing-md rounded-radius-full border border-colors-border-tertiary bg-colors-background-tertiary px-spacing-xl py-spacing-md w-full h-12"
+                      >
+                        <div
+                          class=" w-full text-colors-text-primary typo-body3-reg"
+                        >
+                          <div
+                            class="flex flex-row items-center gap-2"
+                          >
+                            <p
+                              class="truncate"
+                            />
+                          </div>
+                        </div>
+                        <div
+                          class="transform duration-300 "
+                        />
+                      </div>
+                      <button
+                        class="flex h-10 min-w-[150px] items-center justify-center rounded-full bg-colors-background-secondary text-colors-text-tertiary hidden"
+                      />
+                      <div
+                        class="absolute left-0 top-[60px] z-50 h-max w-full flex-col rounded-radius-md border border-colors-border-tertiary bg-colors-background-tertiary  py-spacing-xs shadow-shadow-sm flex pointer-events-none opacity-0 transition-all duration-300 ease-out undefined"
+                      />
+                    </div>
+                  </div>
+                  <div
+                    class="col-span-2 flex w-full flex-col items-start justify-start gap-spacing-xl"
+                  >
+                    <p
+                      class="typo-body2-semi text-colors-text-primary"
+                    />
+                    <div
+                      class="h-12 w-full rounded-full border border-colors-foreground-disabled bg-colors-background-disable p-[14px] text-sm"
+                    >
+                      <p
+                        class="text-center text-colors-text-disable mobile:text-left mobile:text-colors-foreground-disabled tablet:text-colors-foreground-disabled"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="mt-6 flex w-full flex-col items-start justify-start gap-spacing-3xl"
+            >
+              <div
+                class="flex w-full items-center justify-between"
+              >
+                <p
+                  class="typo-body2-semi text-colors-text-primary"
+                />
+                <p
+                  class="typo-body2-med text-colors-text-primary"
+                >
+                  0
+                   
+                </p>
+              </div>
+              <div
+                class="flex w-full items-center justify-between"
+              >
+                <p
+                  class="typo-body2-semi text-colors-text-primary"
+                />
+                <p
+                  class="typo-body2-semi text-colors-text-primary"
+                >
+                  0
+                   
+                </p>
+              </div>
+              <div
+                class="flex w-full flex-col gap-spacing-md rounded-radius-md border border-warning-300 bg-colors-background-warning-primary p-4 text-colors-text-warning"
+                data-testid="suggest-warning"
+              >
+                <p
+                  class="flex items-start justify-start gap-1 break-words text-sm font-normal"
+                >
+                  <span>
+                    <svg
+                      data-testid="tooltip-icon"
+                      fill="none"
+                      height="20"
+                      viewBox="0 0 16 16"
+                      width="20"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M7.99968 7.33325C7.82287 7.33325 7.6533 7.40349 7.52827 7.52851C7.40325 7.65354 7.33301 7.82311 7.33301 7.99992V10.6666C7.33301 10.8434 7.40325 11.013 7.52827 11.138C7.6533 11.263 7.82287 11.3333 7.99968 11.3333C8.17649 11.3333 8.34606 11.263 8.47108 11.138C8.59611 11.013 8.66634 10.8434 8.66634 10.6666V7.99992C8.66634 7.82311 8.59611 7.65354 8.47108 7.52851C8.34606 7.40349 8.17649 7.33325 7.99968 7.33325ZM8.25301 4.71992C8.0907 4.65324 7.90865 4.65324 7.74634 4.71992C7.66451 4.75165 7.58975 4.79922 7.52634 4.85992C7.46746 4.92472 7.42011 4.99913 7.38634 5.07992C7.34902 5.15904 7.33076 5.2458 7.33301 5.33325C7.3325 5.42099 7.34932 5.50796 7.3825 5.58919C7.41567 5.67041 7.46456 5.74429 7.52634 5.80659C7.59115 5.86547 7.66555 5.91282 7.74634 5.94659C7.84734 5.98808 7.95699 6.00413 8.06564 5.99333C8.1743 5.98252 8.27863 5.9452 8.36949 5.88463C8.46034 5.82406 8.53492 5.74211 8.58668 5.64597C8.63845 5.54982 8.6658 5.44244 8.66634 5.33325C8.66389 5.15674 8.59483 4.98767 8.47301 4.85992C8.40961 4.79922 8.33485 4.75165 8.25301 4.71992ZM7.99968 1.33325C6.68114 1.33325 5.3922 1.72425 4.29588 2.45679C3.19955 3.18933 2.34506 4.23052 1.84048 5.4487C1.3359 6.66687 1.20387 8.00731 1.46111 9.30052C1.71834 10.5937 2.35328 11.7816 3.28563 12.714C4.21798 13.6463 5.40587 14.2813 6.69908 14.5385C7.99228 14.7957 9.33273 14.6637 10.5509 14.1591C11.7691 13.6545 12.8103 12.8 13.5428 11.7037C14.2754 10.6074 14.6663 9.31846 14.6663 7.99992C14.6663 7.12444 14.4939 6.25753 14.1589 5.4487C13.8238 4.63986 13.3328 3.90493 12.7137 3.28587C12.0947 2.66682 11.3597 2.17575 10.5509 1.84072C9.74206 1.50569 8.87516 1.33325 7.99968 1.33325ZM7.99968 13.3333C6.94484 13.3333 5.9137 13.0205 5.03664 12.4344C4.15957 11.8484 3.47599 11.0154 3.07232 10.0409C2.66865 9.06636 2.56304 7.994 2.76882 6.95944C2.97461 5.92487 3.48256 4.97456 4.22844 4.22868C4.97432 3.4828 5.92463 2.97485 6.9592 2.76906C7.99376 2.56328 9.06612 2.66889 10.0407 3.07256C11.0152 3.47623 11.8481 4.15982 12.4342 5.03688C13.0202 5.91394 13.333 6.94509 13.333 7.99992C13.333 9.41441 12.7711 10.771 11.7709 11.7712C10.7707 12.7713 9.41417 13.3333 7.99968 13.3333Z"
+                        fill="#EAB308"
+                      />
+                    </svg>
+                  </span>
+                  Offer will be disabled if the remaining wallet balance is insufficient.
+                </p>
+              </div>
+              <div
+                class="flex w-full items-center justify-start gap-2 mobile:hidden"
+              >
+                <label
+                  class="relative flex w-fit cursor-pointer items-center justify-center"
+                >
+                  <input
+                    aria-checked="mixed"
+                    class="border border-colors-foreground-secondary h-4 w-4 appearance-none rounded-radius-xs"
+                    data-testid="make-offer-modal-default-desktop"
+                    id="make-offer-modal-default-desktop-checkbox-custom"
+                    type="checkbox"
+                  />
+                  <span
+                    class="checkbox-black absolute opacity-0"
+                  >
+                    <svg
+                      data-testid="check-icon"
+                      fill="none"
+                      height="12"
+                      style="font-size: 12px;"
+                      viewBox="0 0 14 14"
+                      width="12"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M11.6666 3.5L5.24998 9.91667L2.33331 7"
+                        stroke="var(--colors-foreground-secondary)"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                      />
+                    </svg>
+                  </span>
+                </label>
+                <label
+                  class="typo-body3-reg cursor-pointer text-colors-text-primary"
+                  for="make-offer-modal-default-desktop-checkbox-custom"
+                />
+              </div>
+              <div
+                class="grid w-full grid-cols-2 items-center justify-start gap-4 mobile:hidden"
+              >
+                <button
+                  aria-label="btn"
+                  class="w-full shadow-xs disabled:pointer-events-none h-12 border border-colors-component-buttons-secondary-border bg-colors-background-tertiary text-colors-component-buttons-secondary-foreground
+                        hover:border-colors-component-buttons-secondary-border hover:bg-colors-foreground-primary hover:text-colors-component-buttons-secondary-foreground
+                        disabled:border-colors-border-disabled disabled:bg-colors-background-disable disabled:text-colors-foreground-disabled typo-body2-semi flex cursor-pointer items-center justify-center gap-spacing-md rounded-radius-4xl px-spacing-xl py-spacing-md undefined "
+                >
+                  <div
+                    class="flex items-center justify-center whitespace-nowrap undefined"
+                    data-testid="div-inside-button"
+                  >
+                    <p
+                      class="typo-body2-semi"
+                    />
+                  </div>
+                </button>
+                <button
+                  aria-label="btn"
+                  class="w-full shadow-xs disabled:pointer-events-none h-12 bg-colors-component-buttons-primary-background text-colors-text-on-brand
+                        hover:gradient-02 
+                        disabled:bg-colors-background-disable disabled:text-colors-foreground-disabled typo-body2-semi flex cursor-pointer items-center justify-center gap-spacing-md rounded-radius-4xl px-spacing-xl py-spacing-md undefined "
+                  disabled=""
+                >
+                  <div
+                    class="flex items-center justify-center whitespace-nowrap undefined"
+                    data-testid="div-inside-button"
+                  >
+                    <p
+                      class="typo-body2-semi"
+                    />
+                  </div>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div
+            class="absolute bottom-0 left-0 hidden w-full mobile:block"
+          >
+            <div
+              class="relative h-full w-full"
+            >
+              <div
+                class="z-50 flex w-full flex-col gap-spacing-3xl bg-colors-background-tertiary px-4 py-6 mobile:sticky mobile:top-[100%]"
+              >
+                <div
+                  class="flex w-full items-center justify-start gap-2"
+                >
+                  <label
+                    class="relative flex w-fit cursor-pointer items-center justify-center"
+                  >
+                    <input
+                      aria-checked="mixed"
+                      class="border border-colors-foreground-secondary h-4 w-4 appearance-none rounded-radius-xs"
+                      data-testid="make-offer-modal-default-mobile"
+                      id="make-offer-modal-default-mobile-checkbox-custom"
+                      type="checkbox"
+                    />
+                    <span
+                      class="checkbox-black absolute opacity-0"
+                    >
+                      <svg
+                        data-testid="check-icon"
+                        fill="none"
+                        height="12"
+                        style="font-size: 12px;"
+                        viewBox="0 0 14 14"
+                        width="12"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M11.6666 3.5L5.24998 9.91667L2.33331 7"
+                          stroke="var(--colors-foreground-secondary)"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                        />
+                      </svg>
+                    </span>
+                  </label>
+                  <label
+                    class="typo-body3-reg cursor-pointer text-colors-text-primary"
+                    for="make-offer-modal-default-mobile-checkbox-custom"
+                  />
+                </div>
+                <div
+                  class="grid w-full grid-cols-2 items-center justify-start gap-4"
+                >
+                  <button
+                    aria-label="btn"
+                    class="w-full shadow-xs disabled:pointer-events-none h-12 border border-colors-component-buttons-secondary-border bg-colors-background-tertiary text-colors-component-buttons-secondary-foreground
+                        hover:border-colors-component-buttons-secondary-border hover:bg-colors-foreground-primary hover:text-colors-component-buttons-secondary-foreground
+                        disabled:border-colors-border-disabled disabled:bg-colors-background-disable disabled:text-colors-foreground-disabled typo-body2-semi flex cursor-pointer items-center justify-center gap-spacing-md rounded-radius-4xl px-spacing-xl py-spacing-md undefined "
+                  >
+                    <div
+                      class="flex items-center justify-center whitespace-nowrap undefined"
+                      data-testid="div-inside-button"
+                    >
+                      <p
+                        class="typo-body2-semi"
+                      />
+                    </div>
+                  </button>
+                  <button
+                    aria-label="btn"
+                    class="w-full shadow-xs disabled:pointer-events-none h-12 bg-colors-component-buttons-primary-background text-colors-text-on-brand
+                        hover:gradient-02 
+                        disabled:bg-colors-background-disable disabled:text-colors-foreground-disabled typo-body2-semi flex cursor-pointer items-center justify-center gap-spacing-md rounded-radius-4xl px-spacing-xl py-spacing-md undefined "
+                    disabled=""
+                  >
+                    <div
+                      class="flex items-center justify-center whitespace-nowrap undefined"
+                      data-testid="div-inside-button"
+                    >
+                      <p
+                        class="typo-body2-semi"
+                      />
+                    </div>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

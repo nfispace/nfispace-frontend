@@ -1,0 +1,47 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`molecules/Input > matches snapshot for each type > search 1`] = `
+<div>
+  <div
+    class="flex h-max w-full flex-col gap-spacing-md"
+  >
+    <div
+      class="relative flex w-full cursor-pointer gap-spacing-md"
+    >
+      <div
+        class="absolute left-4 top-0 flex h-full w-4 items-center justify-center"
+      />
+      <input
+        class="h-12 w-full border border-colors-border-primary focus:border-colors-border-brand-solid focus:shadow-focus-ring-ring-brand  rounded-radius-full py-spacing-md outline-none disabled:border-colors-border-tertiary disabled:text-colors-text-disable pl-[40px] pr-[32px] typo-body2-reg z-0 bg-transparent text-colors-text-primary placeholder:text-colors-text-secondary focus:placeholder:text-[#7d7d7d]"
+        placeholder="Search"
+        type="search"
+        value=""
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`molecules/Input > matches snapshot for each type > text 1`] = `
+<div>
+  <div
+    class="flex h-max w-full flex-col gap-spacing-md"
+  >
+    <div
+      class="typo-body2-semi h-6 w-full text-colors-text-primary"
+    >
+      Label
+    </div>
+    <div
+      class="relative flex w-full cursor-pointer gap-spacing-md"
+    >
+      <input
+        class="h-12 w-full border border-colors-border-primary focus:border-colors-border-brand-solid focus:shadow-focus-ring-ring-brand  rounded-radius-full py-spacing-md outline-none disabled:border-colors-border-tertiary disabled:text-colors-text-disable px-spacing-xl typo-body2-reg z-0 bg-transparent text-colors-text-primary placeholder:text-colors-text-secondary focus:placeholder:text-[#7d7d7d]"
+        placeholder="Placeholder"
+        type="text"
+        value="Default Value"
+      />
+    </div>
+  </div>
+</div>
+`;

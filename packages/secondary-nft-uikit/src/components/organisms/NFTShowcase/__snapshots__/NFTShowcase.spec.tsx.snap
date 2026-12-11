@@ -1,0 +1,18 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`NFTShowcase renders correctly 1`] = `
+<div>
+  <div
+    class="mx-[-16px] flex max-w-[1920px] flex-row overflow-hidden desktop:mx-[-48px]"
+  >
+    <div
+      aria-hidden="false"
+      class="flex animate-infinite-scroll flex-row"
+    />
+    <div
+      aria-hidden="true"
+      class="flex animate-infinite-scroll flex-row"
+    />
+  </div>
+</div>
+`;

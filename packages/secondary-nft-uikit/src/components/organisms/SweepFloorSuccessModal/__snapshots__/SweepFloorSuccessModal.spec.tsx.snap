@@ -1,0 +1,103 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`SweepFloorSuccessModal renders correctly 1`] = `
+<div>
+  <div
+    class="fixed left-0 right-0 top-0 z-[999] h-full w-full  invisible"
+  >
+    <div
+      class="absolute z-0 min-h-full w-full cursor-pointer bg-black bg-opacity-25"
+    />
+    <div
+      class="absolute z-10 flex h-full w-full items-center justify-center overflow-x-hidden overflow-y-scroll mobile:overflow-y-hidden mobile:!overflow-y-scroll"
+    >
+      <div
+        class="no-scrollbar relative max-h-full  transform transition-[transform,opacity] ease-out translate-y-[20vh] opacity-0 duration-150"
+      >
+        <div
+          class="grid  min-w-[300px] grid-rows-[max-content_1fr] rounded-b-radius-2xl rounded-t-radius-2xl bg-colors-component-buttons-secondary-foreground-hover transition-all ease-in-out mobile:h-fit mobile:max-h-screen  min-w-[340px] w-full mobile:!max-h-none flex flex-column !bg-colors-background-tertiary"
+        >
+          <div
+            class="border-b border-colors-border-primary px-[32px] py-[24px]"
+          >
+            <p
+              class="typo-body1-semi text-center text-colors-text-primary"
+            />
+          </div>
+          <div
+            class="border-b border-colors-border-primary px-[44px] py-[16px]"
+          >
+            <div
+              class="no-scrollbar flex max-h-[380px] flex-col gap-2 overflow-y-scroll"
+            />
+          </div>
+          <div
+            class="flex flex-col gap-4 px-[26px] py-4"
+          >
+            <div
+              class="flex flex-row items-center justify-between"
+            >
+              <p
+                class="typo-body3-reg text-colors-text-secondary"
+              />
+              <a
+                class="flex items-center gap-1 text-colors-text-brand desktop:typo-body3-med"
+                href="undefined/tx/"
+                target="_blank"
+              >
+                <p
+                  class="typo-body3-med"
+                />
+                <svg
+                  data-testid="external-link-icon"
+                  fill="none"
+                  height="16"
+                  style="font-size: 16px;"
+                  viewBox="0 0 14 14"
+                  width="16"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M11.0002 6.21337C10.8234 6.21337 10.6538 6.28361 10.5288 6.40864C10.4037 6.53366 10.3335 6.70323 10.3335 6.88004V11.6667C10.3335 11.8435 10.2633 12.0131 10.1382 12.1381C10.0132 12.2631 9.84364 12.3334 9.66683 12.3334H2.3335C2.15669 12.3334 1.98712 12.2631 1.86209 12.1381C1.73707 12.0131 1.66683 11.8435 1.66683 11.6667V4.33337C1.66683 4.15656 1.73707 3.98699 1.86209 3.86197C1.98712 3.73695 2.15669 3.66671 2.3335 3.66671H7.12016C7.29697 3.66671 7.46654 3.59647 7.59157 3.47145C7.71659 3.34642 7.78683 3.17685 7.78683 3.00004C7.78683 2.82323 7.71659 2.65366 7.59157 2.52864C7.46654 2.40361 7.29697 2.33337 7.12016 2.33337H2.3335C1.80306 2.33337 1.29436 2.54409 0.919283 2.91916C0.54421 3.29423 0.333496 3.80294 0.333496 4.33337V11.6667C0.333496 12.1971 0.54421 12.7058 0.919283 13.0809C1.29436 13.456 1.80306 13.6667 2.3335 13.6667H9.66683C10.1973 13.6667 10.706 13.456 11.081 13.0809C11.4561 12.7058 11.6668 12.1971 11.6668 11.6667V6.88004C11.6668 6.70323 11.5966 6.53366 11.4716 6.40864C11.3465 6.28361 11.177 6.21337 11.0002 6.21337ZM13.6135 0.746707C13.5458 0.583808 13.4164 0.454357 13.2535 0.386707C13.1733 0.352547 13.0873 0.334427 13.0002 0.333374H9.00016C8.82335 0.333374 8.65378 0.403612 8.52876 0.528636C8.40373 0.65366 8.3335 0.82323 8.3335 1.00004C8.3335 1.17685 8.40373 1.34642 8.52876 1.47145C8.65378 1.59647 8.82335 1.66671 9.00016 1.66671H11.3935L4.52683 8.52671C4.46434 8.58868 4.41475 8.66242 4.3809 8.74366C4.34706 8.8249 4.32963 8.91203 4.32963 9.00004C4.32963 9.08805 4.34706 9.17519 4.3809 9.25643C4.41475 9.33766 4.46434 9.4114 4.52683 9.47337C4.5888 9.53586 4.66254 9.58546 4.74378 9.6193C4.82502 9.65315 4.91216 9.67057 5.00016 9.67057C5.08817 9.67057 5.17531 9.65315 5.25655 9.6193C5.33779 9.58546 5.41152 9.53586 5.4735 9.47337L12.3335 2.60671V5.00004C12.3335 5.17685 12.4037 5.34642 12.5288 5.47145C12.6538 5.59647 12.8234 5.66671 13.0002 5.66671C13.177 5.66671 13.3465 5.59647 13.4716 5.47145C13.5966 5.34642 13.6668 5.17685 13.6668 5.00004V1.00004C13.6658 0.912923 13.6477 0.826856 13.6135 0.746707Z"
+                    fill="var(--colors-text-brand)"
+                  />
+                </svg>
+              </a>
+            </div>
+            <button
+              aria-label="btn"
+              class="w-full shadow-xs disabled:pointer-events-none h-12 bg-colors-component-buttons-primary-background text-colors-text-on-brand
+                        hover:gradient-02 
+                        disabled:bg-colors-background-disable disabled:text-colors-foreground-disabled typo-body2-semi flex cursor-pointer items-center justify-center gap-spacing-md rounded-radius-4xl px-spacing-xl py-spacing-md undefined "
+            >
+              <div
+                class="flex items-center justify-center whitespace-nowrap undefined"
+                data-testid="div-inside-button"
+              >
+                <p
+                  class="typo-body2-semi"
+                />
+              </div>
+            </button>
+            <button
+              aria-label="btn"
+              class="w-full shadow-xs disabled:pointer-events-none h-12 border border-colors-component-buttons-secondary-border bg-colors-background-tertiary text-colors-component-buttons-secondary-foreground
+                        hover:border-colors-component-buttons-secondary-border hover:bg-colors-foreground-primary hover:text-colors-component-buttons-secondary-foreground
+                        disabled:border-colors-border-disabled disabled:bg-colors-background-disable disabled:text-colors-foreground-disabled typo-body2-semi flex cursor-pointer items-center justify-center gap-spacing-md rounded-radius-4xl px-spacing-xl py-spacing-md undefined "
+            >
+              <div
+                class="flex items-center justify-center whitespace-nowrap undefined"
+                data-testid="div-inside-button"
+              >
+                <p
+                  class="typo-body2-semi"
+                />
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

@@ -1,0 +1,20 @@
+{
+  "container-padding-mobile": {
+    "value": "{spacing.4}",
+    "type": "dimension",
+    "parent": "5.Container/Mode 1",
+    "description": ""
+  },
+  "container-padding-desktop": {
+    "value": "{spacing.8}",
+    "type": "dimension",
+    "parent": "5.Container/Mode 1",
+    "description": ""
+  },
+  "container-max-width-desktop": {
+    "value": "{spacing.320}",
+    "type": "dimension",
+    "parent": "5.Container/Mode 1",
+    "description": ""
+  }
+}

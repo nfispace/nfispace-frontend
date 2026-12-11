@@ -1,0 +1,73 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`molecules/ContainerCollapse > matches snapshot 1`] = `
+<div>
+  <div
+    class="flex h-max w-full flex-col rounded-radius-2xl bg-colors-component-buttons-secondary-foreground-hover p-6 transition-all ease-in-out bg-gray-100"
+  >
+    <div
+      class="flex h-6 w-full cursor-pointer flex-row items-center gap-4"
+      data-testid="container"
+    >
+      <div
+        class="flex h-6 w-full flex-row items-center justify-center gap-spacing-md"
+      >
+        <svg
+          data-testid="icon-title"
+        />
+        <div
+          class="typo-body2-semi w-full text-colors-text-primary"
+        >
+          Collapse Title
+        </div>
+      </div>
+      <div
+        class="hidden"
+      >
+        <svg
+          data-testid="chevron-down-icon"
+          fill="none"
+          height="20"
+          style="font-size: 20px; color: blue;"
+          viewBox="0 0 24 24"
+          width="20"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M10.8711 16.6357C11.3594 17.124 12.1523 17.124 12.6406 16.6357L20.1406 9.13574C20.6289 8.64746 20.6289 7.85449 20.1406 7.36621C19.6523 6.87793 18.8594 6.87793 18.3711 7.36621L11.7539 13.9834L5.13672 7.37012C4.64844 6.88184 3.85547 6.88184 3.36719 7.37012C2.87891 7.8584 2.87891 8.65137 3.36719 9.13965L10.8672 16.6396L10.8711 16.6357Z"
+            fill="blue"
+          />
+        </svg>
+      </div>
+      <div
+        class="block"
+      >
+        <svg
+          data-testid="chevron-up-icon"
+          fill="none"
+          height="30"
+          style="font-size: 20px; color: blue;"
+          viewBox="0 0 24 24"
+          width="20"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M10.8711 7.36621C11.3594 6.87793 12.1523 6.87793 12.6406 7.36621L20.1406 14.8662C20.6289 15.3545 20.6289 16.1475 20.1406 16.6357C19.6523 17.124 18.8594 17.124 18.3711 16.6357L11.7539 10.0186L5.13672 16.6318C4.64844 17.1201 3.85547 17.1201 3.36719 16.6318C2.87891 16.1436 2.87891 15.3506 3.36719 14.8623L10.8672 7.3623L10.8711 7.36621Z"
+            fill="blue"
+          />
+        </svg>
+      </div>
+    </div>
+    <div
+      class="w-full border-colors-border-primary transition-all m-0 mt-4 border-t"
+    />
+    <div
+      class="w-full flex-wrap transition-all ease-in-out mt-4 h-max"
+    >
+      <div>
+        Collapse Content
+      </div>
+    </div>
+  </div>
+</div>
+`;

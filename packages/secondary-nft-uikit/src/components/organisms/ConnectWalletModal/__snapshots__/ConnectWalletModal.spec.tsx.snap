@@ -1,0 +1,144 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`ConnectWalletModal renders correctly 1`] = `
+<div>
+  <div
+    class="fixed left-0 right-0 top-0 z-[999] h-full w-full  invisible"
+  >
+    <div
+      class="absolute z-0 min-h-full w-full cursor-pointer bg-black bg-opacity-25"
+    />
+    <div
+      class="absolute z-10 flex h-full w-full items-center justify-center overflow-x-hidden overflow-y-scroll mobile:overflow-y-hidden undefined"
+    >
+      <div
+        class="no-scrollbar relative max-h-full flex items-center justify-center transform transition-[transform,opacity] ease-out translate-y-[20vh] opacity-0 duration-150"
+      >
+        <div
+          class="grid  min-w-[300px] grid-rows-[max-content_1fr] rounded-b-radius-2xl rounded-t-radius-2xl bg-colors-component-buttons-secondary-foreground-hover transition-all ease-in-out mobile:h-fit mobile:max-h-screen  w-full !w-[430px] !h-[440px] mobile:w-screen mobile:max-w-[430px] mobile:!h-[416px] py-[20px] px-[32px] !bg-colors-component-buttons-secondary-foreground-hover mobile:!w-[calc(100%-36px)] !rounded-lg !flex !flex-col"
+        >
+          <div
+            class="flex items-start justify-between  h-[80px]"
+          >
+            <div
+              class="flex w-full flex-row justify-center self-end"
+            >
+              <svg
+                class="min-h-[66px] min-w-[186px]"
+                data-name="Layer 2"
+                data-testid="nfispace-icon"
+                fill="none"
+                height="36"
+                id="nfispace-icon"
+                viewBox="0 0 100 36"
+                width="100"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <g
+                  clip-path="url(#clip0_22386_47949)"
+                >
+                  <path
+                    d="M20.8802 22.1447V16.3214C20.8802 15.2743 20.423 14.7377 19.4713 14.7377H12.8664V22.1447H11.2871V13.2842H19.7953C21.597 13.2842 22.4448 14.2532 22.4448 16.1641V22.1447H20.8779H20.8802Z"
+                    fill="#fff"
+                  />
+                  <path
+                    d="M25.4614 19.2775V22.1427H23.8945V13.2822H35.2892V14.7346H25.4625V17.9677H35.2113V19.2764H25.4625L25.4614 19.2775Z"
+                    fill="#fff"
+                  />
+                  <path
+                    d="M36.4375 22.1447V13.2842H38.0168V22.1447H36.4375Z"
+                    fill="#fff"
+                  />
+                  <path
+                    d="M39.4417 22.1443V20.8221H47.872C48.6035 20.8221 48.8903 20.4564 48.8903 19.7614V19.3289C48.8903 18.6621 48.616 18.2682 47.8845 18.2682H41.45C39.9745 18.2682 39.4395 17.5482 39.4395 16.252V15.283C39.4395 13.9868 39.9745 13.2793 41.45 13.2793H50.2472V14.6015H42.011C41.2795 14.6015 41.0052 14.9672 41.0052 15.6487V15.9758C41.0052 16.6573 41.2795 17.0365 42.011 17.0365H48.4319C49.9187 17.0365 50.4537 17.7565 50.4537 19.0527V20.1395C50.4537 21.4356 49.9187 22.1409 48.4319 22.1409H39.4406L39.4428 22.1432L39.4417 22.1443Z"
+                    fill="#fff"
+                  />
+                  <path
+                    d="M53.3801 19.7368V22.1447H51.8008V13.2842H60.8971C62.3838 13.2842 62.9076 13.9917 62.9076 15.2879V17.5644C62.9076 19.0961 62.385 19.7368 60.8971 19.7368H53.3801ZM61.3419 15.6535C61.3419 14.9721 61.0676 14.6064 60.3361 14.6064H53.3801V18.5074H60.3361C61.0676 18.5074 61.3419 18.1678 61.3419 17.3674V15.6535Z"
+                    fill="#fff"
+                  />
+                  <path
+                    d="M65.9851 22.1447C64.5097 22.1447 63.9746 21.4371 63.9746 20.1432V19.0032C63.9746 17.7071 64.5097 17.0018 65.9851 17.0018H73.79V16.3203C73.79 15.2596 73.3329 14.7366 72.3812 14.7366H64.197V13.2842H72.7052C74.5193 13.2842 75.3546 14.2385 75.3546 16.1641V22.1447H65.984H65.9851ZM73.7912 18.2176H66.5473C65.8158 18.2176 65.5415 18.5833 65.5415 19.2647V19.7628C65.5415 20.4557 65.8158 20.8236 66.5473 20.8236H73.7912V18.2176Z"
+                    fill="#fff"
+                  />
+                  <path
+                    d="M79.3785 22.144C77.5509 22.144 76.7031 21.1897 76.7031 19.2641V16.1612C76.7031 14.2378 77.5509 13.2812 79.3785 13.2812H87.3144V14.7337H79.7059C78.726 14.7337 78.2835 15.2578 78.2835 16.3174V19.1045C78.2835 20.1516 78.726 20.6882 79.7059 20.6882H87.3144V22.1406H79.3785V22.1429V22.144Z"
+                    fill="#fff"
+                  />
+                  <path
+                    d="M91.2809 22.144C89.4532 22.144 88.6055 21.1897 88.6055 19.2641V15.285C88.6055 13.9888 89.153 13.2812 90.6419 13.2812H97.9908C99.4775 13.2812 100.001 13.9888 100.001 15.285V16.477C100.001 17.7732 99.4786 18.4784 97.9908 18.4784H90.1859V19.1079C90.1859 20.155 90.6284 20.6916 91.6082 20.6916H99.7778V22.144H91.2809ZM98.4333 15.6529C98.4333 14.9714 98.159 14.6057 97.4275 14.6057H91.2018C90.4703 14.6057 90.1836 14.9714 90.1836 15.6529V17.2502H97.4275C98.159 17.2502 98.4333 16.8698 98.4333 16.1895V15.6529Z"
+                    fill="#fff"
+                  />
+                  <path
+                    d="M43.0061 33.5739C37.9816 40.4069 17.6915 31.9947 6.19178 18.4589C0.769872 12.081 -1.48672 5.81972 1.02161 2.40888C4.67121 -2.55398 17.0277 0.397249 28.6222 9.00415C28.9665 9.25886 29.3052 9.51696 29.6405 9.7762C19.229 2.10889 8.2892 -0.644228 5.14533 3.63149C3.33577 6.09141 4.49849 10.3456 7.78347 14.9904C10.6925 19.1031 14.7756 22.8784 18.8802 25.8602C31.7006 35.1622 44.3066 36.515 43.8765 28.5273C44.231 30.5276 43.9713 32.263 43.0061 33.5739Z"
+                    fill="#fff"
+                  />
+                </g>
+                <defs>
+                  <clippath
+                    id="clip0_22386_47949"
+                  >
+                    <rect
+                      fill="#fff"
+                      height="36"
+                      width="100"
+                    />
+                  </clippath>
+                </defs>
+              </svg>
+            </div>
+            <button
+              aria-label="button x mark"
+              class="ms-auto inline-flex h-8 w-8 items-center justify-center rounded-lg bg-transparent"
+              data-modal-hide="default-modal"
+              type="button"
+            >
+              <svg
+                aria-hidden="true"
+                class="svg-inline--fa fa-xmark h-[36px] w-[15px] text-colors-text-tertiary !text-colors-text-primary !w-[13px] justify-end"
+                data-icon="xmark"
+                data-prefix="fas"
+                focusable="false"
+                role="img"
+                viewBox="0 0 384 512"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M342.6 150.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L192 210.7 86.6 105.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L146.7 256 41.4 361.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L192 301.3 297.4 406.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L237.3 256 342.6 150.6z"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
+          </div>
+          <div
+            class="mt-10 flex h-fit max-h-[200px] w-full min-w-[344px] flex-col gap-spacing-xl overflow-y-auto false mobile:min-w-[0px]"
+          >
+            <button
+              class="flex h-[56px] w-full items-center justify-between rounded-[999px] border border-colors-border-primary p-4 hover:bg-colors-background-tertiary mobile:h-[48px] mobile:p-[12px]"
+            >
+              <div
+                class="flex h-6 w-max flex-row items-center gap-2"
+              >
+                <div />
+                <div
+                  class="typo-body2-semi text-colors-text-primary mobile:typo-body3-semi"
+                >
+                  Metamask
+                </div>
+              </div>
+              <div
+                class="typo-body3-med flex h-6 w-[72px] items-center justify-center rounded-radius-sm bg-[#252625] px-spacing-md text-[#91918F]"
+              >
+                install
+              </div>
+            </button>
+          </div>
+          <div
+            class="typo-body3-reg mt-10 text-center text-colors-text-primary"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
