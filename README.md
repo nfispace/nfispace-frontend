@@ -58,6 +58,16 @@ lists and explains each one.
 docker build -f packages/secondary-nft/Dockerfile -t nfispace .
 ```
 
+## Smart Contracts
+
+You can view the smart contracts used by NFISpace at the links below:
+
+| Contract Name | Hash |
+|---|---|
+| SpaceportV2 | [0x47Fff7d0575D87e263f26e3C5151D342D116630e](https://www.kubscan.com/address/0x47Fff7d0575D87e263f26e3C5151D342D116630e) |
+| SpaceportOfferV2 | [0x5D89a0b38c92Ae3efBA539d3CE8055E8209dDe5d](https://www.kubscan.com/address/0x5D89a0b38c92Ae3efBA539d3CE8055E8209dDe5d) |
+| SpaceportGateway | [0x0551C8e7D62099A88974D79E0e0BbdB4d56f9269](https://www.kubscan.com/address/0x0551C8e7D62099A88974D79E0e0BbdB4d56f9269) |
+
 ## Known gaps
 
 - The app expects the NFISpace backend API. The backend is not part of this repository.
